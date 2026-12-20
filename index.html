@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Two Quantitative Variables</title><meta name="claude:search" content="Course site for a grade 11 statistics unit on relationships between two quantitative variables (MAT.11.1): lessons, an interactive statistics lab, AI use statement and philosophy bookend. English."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@300;400;600;700&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" id="skip" href="#main"></a>
+<div class="app"><aside class="side" id="side"></aside>
+<div class="content" id="main" tabindex="-1">
+<section class="page" id="pg-home" data-page="home" hidden>
+<div class="herocard"><svg class="heroart" viewBox="0 0 380 300" aria-hidden="true" focusable="false"><g class="l" stroke-width="1.6" stroke-dasharray="7 6" opacity=".7"><line x1="205" y1="10" x2="205" y2="300"/><line x1="0" y1="150" x2="380" y2="150"/></g><g><circle cx="55" cy="262" r="6" class="q"/><circle cx="82" cy="236" r="6" class="p"/><circle cx="100" cy="246" r="5" class="p"/><circle cx="128" cy="208" r="6" class="p"/><circle cx="148" cy="222" r="5" class="q"/><circle cx="165" cy="184" r="6" class="p"/><circle cx="188" cy="172" r="6" class="p"/><circle cx="214" cy="138" r="6" class="p"/><circle cx="236" cy="122" r="6" class="q"/><circle cx="250" cy="148" r="5" class="p"/><circle cx="272" cy="96" r="6" class="p"/><circle cx="298" cy="84" r="6" class="p"/><circle cx="322" cy="66" r="6" class="q"/><circle cx="346" cy="44" r="6" class="p"/><circle cx="118" cy="230" r="5" class="p"/><circle cx="228" cy="160" r="5" class="p"/><circle cx="160" cy="196" r="5" class="q"/><circle cx="286" cy="112" r="5" class="p"/></g></svg>
+<p class="eyebrow">Grade 11 · MAT.11.1</p>
+<h1>Two Quantitative Variables</h1>
+<p class="lead">How do we describe, measure and question a relationship between two sets of numbers?</p>
+<a class="btn" href="#lessons">See the lessons</a>
+<p class="meta">SCED 470 Capstone · Fatma Durut · Fall 2026</p>
+</div>
+<div class="note">Six lessons of 80 minutes. Each lesson has a lesson plan, a worksheet, an answer key and teacher notes. The five homeworks, with possible student work, are on the Homeworks page. The Statistics Lab is the tool used in the lessons.</div>
+<h2>The big question</h2>
+<p>When two sets of numbers seem to move together, what can we say about them, and what can we not say? Students collect their own data, then work with real datasets, and learn to describe a relationship, measure how strong it is, and question what it means.</p>
+<h2>What students will learn</h2>
+<ul><li>Read a scatter plot and describe direction, strength and shape.</li><li>Measure a relationship in two ways: counting points in four quadrants (QCR), and reading the correlation coefficient from software.</li><li>See how outliers and messy data change the picture.</li><li>Tell a relationship apart from a cause.</li></ul>
+<h2>Tools and ways of working</h2>
+<ul><li><b>The Lab</b>, a tool made for this unit: scatter plots with mean lines, quadrant counts and r that change as you remove points or change the data.</li><li><b>My data</b>, a part of the Lab where you paste or upload your own poster data and analyse it at home.</li><li><b>AI as a thinking partner</b>, always checked by the teacher. See the AI use statement.</li></ul>
+<h2>On this site</h2>
+<div class="cards" id="homecards"></div>
+</section>
+<section class="page" id="pg-lessons" data-page="lessons" hidden>
+<p class="eyebrow">Six lessons · 80 minutes each</p>
+<h1>Lessons</h1>
+<p class="lead">Choose a lesson from the cards, or from the Lessons menu at the top.</p>
+<div class="cards" id="lessoncards"></div>
+</section>
+<section class="page" id="pg-lesson1" data-page="lesson1" hidden>
+<p class="eyebrow">Lesson 1 · 80 minutes</p>
+<h1>Our Own Data</h1>
+<p class="lead">Students measure themselves at home and enter the numbers in a class form. In the lesson they first try the graphs they already know, then see why a scatter plot is needed, and use the class data to compare a strong, a weaker and no relationship.</p>
+
+<h2 id="lesson1-plan">Lesson plan</h2>
+<h3>Learning goals</h3>
+<ul><li>Show that graphs of one variable (dot plot, histogram, box plot) cannot show how two variables change together, and that a scatter plot can.</li>
+<li>Read a scatter plot: each point is one student with two measurements. Find your own point.</li>
+<li>Describe a pattern with three words: direction (up or down), strength (tight or spread out) and shape (line or not).</li>
+<li>Tell the difference between "there is a relationship" and "one thing causes the other".</li>
+<li>Explain why real data is not always clean.</li></ul>
+<h3>How the lesson matches the curriculum</h3>
+<p class="small">Based on the MEB programme page for Mathematics grade 11 (tymm.meb.gov.tr/matematik-dersi/unite/298).</p>
+<div class="tablewrap"><table><tr><th>Programme idea</th><th>Where it is in this lesson</th></tr>
+<tr><td>MAT.11.1.1: students collect or get two-variable data and prepare it for analysis; data can come from measurement</td><td>Homework 1 (measure yourself) and the class form. Data are ready for analysis when the teacher downloads the CSV.</td></tr>
+<tr><td>MAT.11.1.1: choose a tool to show the data (table, scatter plot); the scatter plot is made with software</td><td>Parts A and B: the lab makes the scatter plot. Students decide why it is needed.</td></tr>
+<tr><td>"Bridge": ask students whether the graphs they know from middle school and grade 9 are enough</td><td>Part A: dot plots of height and of arm span, then the question "do tall students have long arms?"</td></tr>
+<tr><td>Data privacy and honest data</td><td>Students are shown only as secret codes. Only the teacher knows the codes. Real values stay unchanged; odd values are discussed (Part D).</td></tr>
+<tr><td>MAT.11.1.2: discuss conclusions made by others</td><td>Part D, question 4: "Students born in July are taller." Part D, question 5: cause.</td></tr>
+<tr><td>Assessment ideas: worksheet and group discussion</td><td>The worksheet is handed in; pair talk in every part.</td></tr></table></div>
+<h3>The three pairs</h3>
+<div class="tablewrap"><table><tr><th>Pair</th><th>What we expect</th><th>Why we use it</th></tr>
+<tr><td>Height and arm span</td><td>Strong, positive</td><td>Leonardo da Vinci's rule: arm span is about the same as height</td></tr>
+<tr><td>Height and hand length</td><td>Positive, but more spread out (a guess, not a fact)</td><td>Da Vinci's rule says hand length is about one tenth of height. Measuring a hand is harder, so the data may be messy</td></tr>
+<tr><td>Height and birth month</td><td>No relationship</td><td>A pair that should be unrelated</td></tr></table></div>
+<h3>Before the lesson</h3>
+<ul><li>The day before: download the form answers as a CSV (see Homework 1). Open the <a href="#lab">Statistics Lab</a>, part "Lesson 1 · Our class", upload the file and check the three pairs. Keep the numbers hidden (the teacher-view box stays unticked).</li>
+<li>Check that every student sent an answer and that the values are in cm. Ask students with strange values to measure again, or keep them for Part D. Do not change numbers quietly.</li>
+<li>Each student has a secret code from the teacher. Do not say whose code is whose.</li>
+<li>One printed worksheet per student, plus a printed copy of the height and arm span scatter plot (for Part E).</li>
+<li>If very few students sent data (a guess: fewer than about 15), the plots look thin. Measure a few extra students in class.</li></ul>
+<h3>Flow (80 minutes)</h3>
+<div class="tablewrap"><table class="flow"><tr><th>Time</th><th>Teacher</th><th>Students</th><th>Listen for</th></tr>
+<tr><td>0–11<br>Bridge</td><td>Lab: "Our class", View = Dot plot. Shows height, then arm span. Asks: What can we say about each? Then: "Do tall students also have long arms? Can these two graphs tell us?"</td><td>Look at the two dot plots. Answer Part A. Talk with a partner.</td><td>"We can see the middle and how spread out", but "we cannot see which student is which". This is the gap the scatter plot fills.</td></tr>
+<tr><td>11–23<br>First scatter plot</td><td>Switches to Scatter plot: height (x) and arm span (y), codes shown. Asks the three questions, one at a time: What do you notice? What do you wonder? What is going on? Gives 2 minutes to find the own code.</td><td>Write one answer for each question in Part B. Find their own dot by the code. Share with a partner.</td><td>"Dots go up", "taller people have longer arms", "who is that dot?" One dot may be far from the line.</td></tr>
+<tr><td>23–36<br>Predict and compare</td><td>Names the two next pairs but shows no data. Gives 2 minutes to predict. Then shows hand length and birth month, one by one (4 minutes each).</td><td>Draw about 12 dots on empty axes for each pair (Part C). Then fill in the table row by row and compare with the guess.</td><td>Hand length: positive but more spread out. Birth month: no pattern. Many students may expect a pattern for birth month.</td></tr>
+<tr><td>36–47<br>Messy data and cause</td><td>Puts Part D to the class one question at a time. Asks for reasons, not only answers. Question 5 leads into the idea about cause.</td><td>Talk in pairs for each question (1 minute), then share. Write short answers.</td><td>Where does a hand start? A bent wrist. Rounding. A mistake or a real outlier. Luck in birth month.</td></tr>
+<tr><td>47–63<br>Messy sheet and data diary</td><td>Gives Part D2 (invented messy table). Asks for the rule "never delete quietly": correct, note and ask, or keep.</td><td>Find the problems, complete the data diary, decide about code 111.</td><td>"Delete the strange rows." "Fix 1680 to 168 for sure." The very tall student is real: keep.</td></tr>
+<tr><td>63–73<br>Exit</td><td>Gives Part E. Students work alone. Walks around and reads over shoulders without helping.</td><td>Answer the three exit questions on their own.</td><td>Do they use the line, not only one dot? Do they refuse to guess far outside the data?</td></tr>
+<tr><td>73–80<br>Close</td><td>Collects the worksheets. Says the last sentence: a pattern tells us two things go together, not why.</td><td>Hand in the worksheet.</td><td></td></tr></table></div>
+<p class="small">If time is short, move Part E to the start of Lesson 2.</p>
+<p><b>Tools:</b> the "Lesson 1 · Our class" part of the Statistics Lab (dot plot, scatter plot, mean lines, secret codes). The dashed mean lines are on by default. Tell students: "These lines show the averages. We use them next lesson." Quadrant counts and QCR stay hidden until Lesson 2.</p>
+<h3>Sources behind this lesson</h3>
+<p class="small">Page numbers are the printed book numbers.</p>
+<ul class="small"><li>Garfield &amp; Ben-Zvi (2008), pp.413–415: the da Vinci body-measurement activity.</li>
+<li>Garfield &amp; Ben-Zvi, p.405: use data with negative and zero relationships, not only positive ones.</li>
+<li>GAISE II, p.95: the three opening questions (notice, wonder, what is going on).</li>
+<li>GAISE II, pp.112–113: the height and arm span exit questions.</li>
+<li>GAISE II, p.89: agree on the definition of each measurement first, and measure at home to avoid sensitive situations in class.</li></ul>
+
+<h2 id="lesson1-worksheet">Student worksheet: Lesson 1</h2>
+<div class="ws">
+<p>My secret code: ________ &nbsp; Date: ________</p>
+<h3>Words we will use</h3>
+<div class="tablewrap"><table><tr><th>Word</th><th>Meaning</th></tr>
+<tr><td>Dot plot</td><td>A graph for <b>one</b> measurement. Each dot is one student.</td></tr>
+<tr><td>Scatter plot</td><td>A graph for <b>two</b> measurements. Each dot is one student, with both measurements.</td></tr>
+<tr><td>Direction</td><td>Going up (positive) or going down (negative)</td></tr>
+<tr><td>Strength</td><td>Dots close together (strong) or spread out (weak)</td></tr>
+<tr><td>Shape</td><td>The dots follow a line, or a curve, or no pattern</td></tr>
+<tr><td>Outlier</td><td>A dot far away from the others</td></tr></table></div>
+<h3>Part A. Graphs we already know (11 min)</h3>
+<p>Your teacher shows two dot plots of our class: one for height and one for arm span.</p>
+<ol><li>What can you say about the heights in our class? ______________________________</li>
+<li>What can you say about the arm spans? ______________________________</li>
+<li>Do taller students also have longer arms? Can you answer this from the two dot plots alone? Yes or no, and why? ______________________________</li>
+<li>What kind of graph could show both measurements for each student? Draw an idea: ______________________________</li></ol>
+<h3>Part B. The first scatter plot (11 min)</h3>
+<p>Now each dot is one student. The x-axis is height and the y-axis is arm span.</p>
+<ol><li>What do you <b>notice</b>? ______________________________</li><li>What do you <b>wonder</b>? ______________________________</li><li>What do you think is <b>going on</b> in this graph? ______________________________</li>
+<li>Find <b>your own dot</b> with your secret code. Is it near the middle of the dots or far from them? Do not tell your code to others. ______________________________</li></ol>
+<h3>Part C. Predict, then compare (12 min)</h3>
+<p>We will look at two more pairs. Do not look at the screen yet. On empty axes, draw about 12 dots to show what you <b>expect</b>.</p>
+<p><b>Pair 1: Height (x) and hand length (y)</b></p>
+<ul><li>Draw your dots on your own sheet.</li><li>Do you expect the dots to go up, go down, or have no pattern? ______ &nbsp; Strong or weak? ______</li></ul>
+<p><b>Pair 2: Height (x) and birth month (y)</b></p>
+<ul><li>Draw your dots on your own sheet.</li><li>Do you expect the dots to go up, go down, or have no pattern? ______ &nbsp; Strong or weak? ______</li></ul>
+<p>Now look at the real graphs and fill in the table.</p>
+<div class="tablewrap"><table><tr><th>Pair</th><th>Direction (up, down, none)</th><th>Strength (strong, medium, weak, none)</th><th>Shape (line, curve, no pattern)</th><th>Did my guess match?</th></tr>
+<tr><td>Height and arm span</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Height and hand length</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Height and birth month</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<p><b>Which pair was easiest to describe? Why?</b> ______________________________</p>
+<h3>Part D. Real data is not always clean (9 min)</h3>
+<ol><li>Look at the height and hand length graph. Is it as tidy as height and arm span? ______</li>
+<li>Give <b>two reasons</b> why measuring hand length may be harder than measuring arm span. ______________________________</li>
+<li>Find a dot that looks very different from the others. What could be the reason? A mistake? A real student who is very different? What should we do with it: delete it, change it, or keep it and say why? ______________________________</li>
+<li>Look at height and birth month. Imagine someone says: "Students born in July are taller." What do you say? Use the graph. ______________________________</li>
+<li>In the height and arm span graph, the dots go up. Does this mean that a long height <i>makes</i> a long arm span? Or is there another explanation? ______________________________</li></ol>
+<h3>Part D2. The messy sheet and the data diary (16 min)</h3>
+<p><b>Invented data.</b> This table was made by the teacher to practise. It is <b>not</b> from our class. Thirteen students wrote their height and arm span. Some answers are messy. In the lab the values must be numbers in cm.</p>
+<div class="tablewrap"><table><tr><th>Code</th><th>Height</th><th>Arm span</th></tr>
+<tr><td>101</td><td>168</td><td>170</td></tr><tr><td>102</td><td>1.72</td><td>1.70</td></tr><tr><td>103</td><td>165,5</td><td>164</td></tr><tr><td>104</td><td>172 cm</td><td>174 cm</td></tr><tr><td>105</td><td>about 170</td><td>169</td></tr><tr><td>106</td><td>&nbsp;</td><td>160</td></tr><tr><td>107</td><td>158</td><td>159</td></tr><tr><td>107</td><td>158</td><td>159</td></tr><tr><td>108</td><td>168</td><td>1680</td></tr><tr><td>109</td><td>148</td><td>171</td></tr><tr><td>110</td><td>16.8</td><td>166</td></tr><tr><td>111</td><td>201</td><td>203</td></tr><tr><td>112</td><td>186</td><td>169</td></tr></table></div>
+<ol><li>Find every problem. For each row write the code and the problem. ______________________________</li>
+<li>Rule: <b>never delete quietly.</b> For each problem choose one action: <b>correct</b> (we are sure what it means), <b>note and ask</b> (we are not sure), or <b>keep</b> (it is real). Complete the data diary.
+<div class="tablewrap"><table><tr><th>Code</th><th>What I found</th><th>Action</th><th>Why</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></li>
+<li>Code 111 is 201 cm. Is it a mistake? What would you do and why? Code 112 has height 186 and arm span 169. What do you see on the graph, and what would you do? ______________________________</li>
+<li>Our class form: how can we make these problems happen less next time? (Think about the form: unit, number only, one answer per student, anonymous code.) ______________________________</li></ol>
+<h3>Part E. Exit questions (8 min)</h3>
+<p>Use the printed height and arm span graph.</p>
+<ol><li>Draw the straight line that you think follows the dots best. Mike is 5 cm taller than George. What do you expect about their arm spans? Explain in one sentence. ______________________________</li>
+<li>Two new students: Jane is 158 cm tall with an arm span of 154 cm. Rhonda is 163 cm tall with an arm span of 165 cm. Mark both on the graph. Whose dot is closer to your line? ______</li>
+<li>Doug is 210 cm tall. Would you use this graph to guess his arm span? Why or why not? ______________________________</li></ol>
+</div>
+
+<h2 id="lesson1-answer-key">Answer key</h2>
+<p class="small">Teacher only.</p>
+<h3>Part D2: the messy sheet</h3>
+<div class="tablewrap"><table><tr><th>Code</th><th>Problem</th><th>Action</th></tr>
+<tr><td>102</td><td>Metres (1.72, 1.70) instead of cm</td><td>Correct: 172 and 170. The unit is clear because the numbers are around 1.7. Write it in the diary.</td></tr>
+<tr><td>103</td><td>Decimal comma (165,5)</td><td>Correct: 165.5.</td></tr>
+<tr><td>104</td><td>Unit written in the cell ("172 cm")</td><td>Correct: write the number only; put cm in the column title.</td></tr>
+<tr><td>105</td><td>Approximate value ("about 170")</td><td>Note and ask the student to measure again. Do not guess. Until then, do not use this row.</td></tr>
+<tr><td>106</td><td>Blank height</td><td>Note: missing. Do not write 0. This row cannot be drawn.</td></tr>
+<tr><td>107 (twice)</td><td>Same code twice, same values</td><td>Probably a double submission: keep one row, note the other.</td></tr>
+<tr><td>108</td><td>Arm span 1680</td><td>Probably a typing mistake for 168, but not sure: note and ask. Do not change it quietly.</td></tr>
+<tr><td>109</td><td>Height 148 and arm span 171: a 23 cm difference</td><td>Possibly swapped or mistyped. Note and ask; do not swap quietly.</td></tr>
+<tr><td>110</td><td>Height 16.8 (probably 168)</td><td>Note and ask (a sure guess, but ask).</td></tr>
+<tr><td>111</td><td>201 cm height, 203 cm arm span</td><td>Keep. It is possible: a very tall student with a matching arm span. Unusual does not mean wrong. Ask the student only if you want to be sure.</td></tr>
+<tr><td>112</td><td>Height 186 and arm span 169: the dot is far below the line</td><td>Possibly the digits were swapped (168). Note and ask; do not change it quietly. In the lab this dot sits away from the others.</td></tr></table></div>
+<p class="small">Key idea for the diary (question 2): correct when sure, note and ask when not sure, keep when real. Never delete quietly. Linked to the 7-step plan: items 1 (tool), 6 (recording) and 7 (privacy, honesty). The data is invented by Claude; the rows are labelled so in the worksheet.</p>
+<h3>Exit question answers (check against your own data)</h3>
+<ol><li>A taller student is expected to have a longer arm span. If the line is close to "arm span = height", 5 cm taller means about 5 cm longer arm span. In the GAISE II example, the line has a slope of 0.977, so the difference is about 4.9 cm.</li>
+<li>In the GAISE II example data, Rhonda's dot is closer to the line than Jane's (calculated: Jane is about 4.9 cm below the line, Rhonda about 1.2 cm above). Plot both on your class graph to check, because your class line may be different.</li>
+<li>210 cm is outside the heights in the class data, so we should not trust a guess there. This is the idea that we should not predict far outside our data (Garfield &amp; Ben-Zvi, p.415).</li></ol>
+<p><b>One sentence to end the lesson:</b> "A pattern in data tells us two things go together. It does not tell us why."</p>
+
+<h2 id="lesson1-teacher-notes">Teacher notes</h2>
+<h3>Before the lesson</h3>
+<ul><li>Download the form answers as a CSV and upload it in the lab. Do not change numbers quietly. If a value looks impossible (for example a hand length of 2 cm), ask the student to check it, or keep it and use it in Part D.</li>
+<li>Students appear only as codes. When you talk about an outlier, say "a student" or "this code", never a name. Do not ask who it is.</li>
+<li>For practice, use "Use sample data" in the lab. These are 28 invented 11th-grade students, not real people.</li>
+<li>Print the height and arm span graph as a backup in case the technology fails (Garfield &amp; Ben-Zvi, p.143 suggests printed handouts).</li></ul>
+<h3>What the sample data show (invented data, checked by calculation)</h3>
+<div class="tablewrap"><table><tr><th>Pair</th><th>What you see</th><th>For your own checking (teacher view in the lab)</th></tr>
+<tr><td>Height and arm span</td><td>Strong, positive, close to a line. Three dots stand out: code 975 (arm span 14 cm shorter than height), code 109 (height 148, arm span 171) and code 112 (height 186, arm span 169). Code 111 is very tall (201) but fits the pattern. Good examples for Part D.</td><td>n = 28. Q1 = 12, Q2 = 1, Q3 = 14, Q4 = 1, QCR = 0.86, r ≈ 0.86</td></tr>
+<tr><td>Height and hand length</td><td>Positive, wider spread. One hand length (code 673) is large for the height.</td><td>Q1 = 13, Q2 = 2, Q3 = 13, Q4 = 0, QCR = 0.86, r ≈ 0.80</td></tr>
+<tr><td>Height and birth month</td><td>No pattern</td><td>Q1 = 7, Q2 = 8, Q3 = 7, Q4 = 6, QCR = 0.00, r ≈ 0.05</td></tr></table></div>
+<p class="small">Mean height 169.5 cm, mean arm span 171.0 cm, mean hand length 18.8 cm in the sample. Your real class will give different numbers. The sample is made to look like a mixed class of 28 and has three unusual students on purpose (codes 109, 111 and 112; the same three values are in the Part D2 sheet). Do not say that real data will look like this.</p>
+<h3>What to listen for</h3>
+<p>Garfield &amp; Ben-Zvi (pp.404–405) list common student ideas about relationships:</p>
+<ul><li>Prior belief drives the judgment. Some students may "see" a birth month pattern because they expect one.</li>
+<li>Students find a negative relationship harder than a positive one. This lesson has no negative pair; Lesson 2 has one.</li>
+<li>Students turn a relationship into a cause ("tall makes long arms"). Part D, question 5 is for this.</li>
+<li>In Part A, some students will say the dot plots are "enough". Ask: How do you know which tall student has which arm span? The point of the bridge is that they find this gap themselves.</li></ul>
+<h3>Notes for each part</h3>
+<div class="tablewrap"><table><tr><th>Part</th><th>What you want students to say</th><th>If it goes differently</th></tr>
+<tr><td>A</td><td>Dot plots show the middle and the spread of each measurement, but not who is tall and has a long arm. We need both measurements for each student.</td><td>If they suggest a table: it works but is hard to see for 25 students. Say: "Yes, and a graph can show the same thing at a glance."</td></tr>
+<tr><td>B</td><td>"Dots go up", "taller people have longer arms", questions about who the dots are</td><td>If nobody notices direction, ask: "What happens to arm span when height goes up?"</td></tr>
+<tr><td>C</td><td>Different guesses are fine. The point is to commit before seeing the data (Garfield &amp; Ben-Zvi, p.410; predict-and-test, p.140). Real data: arm span positive, strong, line. Hand length positive, weaker. Birth month none.</td><td>If hand length looks as tidy as arm span, say so honestly and ask why we expected otherwise. If many guess a pattern for birth month, keep these guesses for Part D.</td></tr>
+<tr><td>D</td><td>Measuring a hand is harder: where does the hand start, a bent wrist, rounding. A very different dot may be a mistake or a real person. We do not delete it; we ask why.</td><td>If birth month shows a faint pattern, ask: "With only this many students, could it be luck?" Do not teach r yet. We come back to this in Lesson 3.</td></tr>
+<tr><td>E</td><td colspan="2">See the Answer key tab</td></tr></table></div>
+
+<h2 id="lesson1-check">Assumptions</h2>
+<ul class="small"><li>Timings assume a 80-minute lesson.</li>
+<li>The curriculum table is based on the MEB programme page for MAT.11.1.</li>
+<li>The ranges for height, arm span and hand length are estimates.</li>
+<li>The measurement definitions are proposals to agree with the class teacher.</li>
+<li>That hand length will be messier than arm span is an expectation, not a fact. The real data may be different.</li>
+<li>The exit question answers use the GAISE II example data. Compare them with the class data.</li>
+<li>The Google Form steps are general instructions for Google Forms and Sheets.</li>
+<li>The lab reads the CSV in the browser. If the file chooser does not work in the preview, use the downloaded version.</li></ul>
+</section>
+<section class="page" id="pg-lesson2" data-page="lesson2" hidden>
+<p class="eyebrow">Lesson 2 · 80 minutes</p>
+<h1>Counting in Quadrants</h1>
+<p class="lead">Do more hives mean more honey? Students use beekeeping data from Türkiye to learn a way of measuring a relationship by counting points in four quadrants.</p>
+
+<h2 id="lesson2-plan">Lesson plan</h2>
+<h3>Learning goals</h3>
+<ul><li>Draw the two mean lines on a scatter plot and name the four quadrants.</li>
+<li>Count the points in each quadrant and calculate the quadrant count ratio (QCR) = [(Q1 + Q3) − (Q2 + Q4)] ÷ n.</li>
+<li>Say what a QCR near +1, near 0 and near −1 looks like, and link it to direction and strength from Lesson 1.</li>
+<li>See that the same two variables can show a different relationship in different years, and ask who chose the years.</li>
+<li>Meet a negative relationship: more hives, but less honey per hive.</li>
+<li>Name the situation, the two variables and the unit of observation (one dot = one year).</li>
+<li>Check a research question with the 8 criteria and fix two weak versions.</li>
+<li>Question a claim made by someone else (MAT.11.1.2): which part is data, and which part goes beyond it?</li></ul>
+<h3>The two pairs</h3>
+<div class="tablewrap"><table><tr><th>Pair</th><th>What we expect</th><th>Why we use it</th></tr>
+<tr><td>Number of hives and honey production, 1995–2025 (one dot = one year)</td><td>Positive, strong (QCR close to +1)</td><td>An everyday guess that most students will agree with: more hives, more honey</td></tr>
+<tr><td>Number of hives and honey per hive, 1995–2025</td><td>Negative</td><td>The first negative pair in the unit. It also surprises: more hives, less honey per hive</td></tr></table></div>
+<h3>Before the lesson</h3>
+<ul><li>Open the <a href="#lab">Statistics Lab</a> (Years tab) on the projector. Tick "Hide the numbers" so the counts and the QCR are not shown yet.</li>
+<li>Start with start year 1995 and end year 2025. Test the two sliders and the "Compare hives with" menu before class.</li>
+<li>One printed worksheet per student.</li>
+<li>Know the answers (teacher notes) before the class. Two points, 2011 and 2012, are close to the lines, so check them on your screen.</li></ul>
+<h3>Flow (80 minutes)</h3>
+<div class="tablewrap"><table class="flow"><tr><th>Time</th><th>Teacher</th><th>Students</th><th>Listen for</th></tr>
+<tr><td>0–7<br>Situation and data card</td><td>Reads the situation aloud. Asks: what is one dot? What are the two variables and their units? Shows the data card.</td><td>Fill the Start boxes.</td><td>"One dot is one hive." (it is one year.)</td></tr>
+<tr><td>7–13<br>Opening</td><td>Tells the story: in 1995 Türkiye had about 3.9 million hives and 68.6 thousand tons of honey. In 2025 it had about 8.8 million hives and 97.3 thousand tons. Asks: Do more hives mean more honey? Does not show a graph yet. Gives 2 minutes for Part A.</td><td>Write a guess for Part A and sketch about 10 dots on empty axes (one dot is one year). Share with a partner.</td><td>"More hives, more honey", but some students may say weather or luck matters. Keep the sketches for later.</td></tr>
+<tr><td>13–27<br>Count</td><td>Shows the Years tab (1995–2025) with the numbers hidden. Points out the two dashed mean lines and names Q1 to Q4. Gives 3 minutes to count. Then unhides the numbers and shows the formula for QCR. Asks Part B, questions 4 and 5.</td><td>Count the dots in each quadrant in pairs and write the numbers in Part B. Calculate QCR. Say what +1, 0 and −1 would look like.</td><td>A dot on a line is not counted. Q1 and Q3 are "together", Q2 and Q4 are "against".</td></tr>
+<tr><td>27–40<br>Different years</td><td>Asks students to guess what happens if we look only at some years. Hands the sliders to a pair of students (or does it herself). Shows three windows one by one with the numbers hidden, then unhides. Leads the talk in Part C, questions 2 and 3.</td><td>Guess first, count, calculate QCR for each window. Fill in the table in Part C.</td><td>1995–2012 is still positive. 2013–2025 is below zero even though the number of hives grew a lot. Who chose the years?</td></tr>
+<tr><td>40–51<br>Negative</td><td>Defines honey per hive = honey production ÷ number of hives. Asks for a prediction first. Switches "Compare hives with" to "Honey per hive". Students count again.</td><td>Predict direction. Count the quadrants and calculate QCR for 1995–2025. Write two possible reasons.</td><td>The dots go down. Surprise: "More hives, but each hive gives less." Reasons are ideas, not facts.</td></tr>
+<tr><td>51–64<br>Is our question a good question?</td><td>Shows the bee question and two weak versions. Introduces the 8 criteria (MEB book, printed p. 22). Pairs rate and fix.</td><td>Part E: rate each version, rewrite the weak ones.</td><td>"It is all good." Ask: which criterion does it fail? Link to the Homework 2 rubric.</td></tr>
+<tr><td>64–72<br>Someone else's claim</td><td>Shows the news sentence in Part F. Asks what the data support and what is added.</td><td>Part F.</td><td>"The news is wrong." It is partly right: which part?</td></tr>
+<tr><td>72–79<br>Exit</td><td>Gives Part G. Students work alone. Walks around and reads over shoulders without helping.</td><td>Sort eight years into quadrants, calculate QCR and answer the "more hives make more honey" claim in one sentence.</td><td>Do they count correctly? Do they say "goes together" and not "causes"?</td></tr>
+<tr><td>79–80<br>Close</td><td>Collects the worksheets. Says the last sentence: QCR tells us direction and strength by counting. It does not tell us why.</td><td>Hand in the worksheet.</td><td></td></tr></table></div>
+<p class="small">If time is short, drop Part C question 3 or Part F and bring it back in Lesson 3. If Lesson 1 ran out of time, start with Part E of Lesson 1 for five minutes.</p>
+<p><b>Tools:</b> the Years tab of the <a href="#lab">Statistics Lab</a> (hives, honey, honey per hive, start and end year sliders, hide the numbers).</p>
+<h3>Sources behind this lesson</h3>
+<p class="small">Page numbers are the printed book numbers. </p>
+<ul class="small"><li>GAISE II, pp.60–61: counting points in four quadrants to describe a relationship (the quadrant count ratio).</li>
+<li>Burrill &amp; Ben-Zvi (2019), ch.4, pp.83–84: students split a scatter plot into four regions with lines at the middle of the data.</li>
+<li>Garfield &amp; Ben-Zvi (2008), p.140: predict first, then test with the data.</li>
+<li>Garfield &amp; Ben-Zvi, pp.404–405: common ideas about relationships (negative relationships are harder; prior belief drives the judgment).</li>
+<li>Garfield &amp; Ben-Zvi, p.401: introduction of data over time.</li>
+<li>GAISE II, p.95: the "notice, wonder" style of asking about a graph (used in Lesson 1).</li></ul>
+
+<h2 id="lesson2-worksheet">Student worksheet: Lesson 2</h2>
+<div class="ws">
+<p>Student number: ________ &nbsp; Date: ________</p>
+<h3>Words we will use</h3>
+<div class="tablewrap"><table><tr><th>Word</th><th>Meaning</th></tr>
+<tr><td>Mean</td><td>The average: add all the numbers and divide by how many there are</td></tr>
+<tr><td>Mean line</td><td>A line on the graph at the mean of one variable (one vertical, one horizontal)</td></tr>
+<tr><td>Quadrant</td><td>One of the four parts made by the two mean lines: Q1 upper right, Q2 upper left, Q3 lower left, Q4 lower right</td></tr>
+<tr><td>QCR (quadrant count ratio)</td><td>A number from −1 to +1 made by counting dots in the quadrants</td></tr>
+<tr><td>Negative relationship</td><td>When one variable goes up, the other goes down</td></tr></table></div>
+<h3>Start. The situation and the data (5 min)</h3>
+<p><b>Situation (imagined).</b> A beekeepers' association in Türkiye asks you, as a young analyst: "We have more hives than before. Do we get more honey?" You have yearly numbers from a government report.</p>
+<p><b>Data card.</b> Source: TEPGE, Arıcılık Ürün Raporu 2025 (yearly table), numbers from TÜİK; 2025 from the TÜİK table. Number of hives and honey production in Türkiye for each year, 1995–2025. Honey production is in thousand tons.</p>
+<ol><li>What is <b>one dot</b> on our graph? ______________________________</li>
+<li>Variable 1 (x-axis): ____________ (unit: ______) &nbsp; Variable 2 (y-axis): ____________ (unit: ______)</li></ol>
+<h3>Part A. Guess first (7 min)</h3>
+<p>In Türkiye, the number of beehives has grown a lot. In 1995 there were about 3.9 million hives and 68.6 thousand tons of honey. In 2025 there were about 8.8 million hives and 97.3 thousand tons of honey. Each dot in our graph is <b>one year</b>, from 1995 to 2025.</p>
+<ol><li>Do you think years with more hives also had more honey? Circle one: <b>more honey &nbsp; less honey &nbsp; no clear pattern</b></li>
+<li>On empty axes (hives on the x-axis, honey on the y-axis), draw about 10 dots to show what you expect.</li></ol>
+<h3>Part B. Count the quadrants (13 min)</h3>
+<p>Your teacher shows the graph for 1995–2025. The dashed vertical line is at the mean number of hives. The dashed horizontal line is at the mean honey production. Do not look at the numbers yet.</p>
+<ol><li>Count the dots in each quadrant. A dot on a line is not counted.
+<div class="tablewrap"><table><tr><th>Q2 (upper left)</th><th>Q1 (upper right)</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td></tr><tr><th>Q3 (lower left)</th><th>Q4 (lower right)</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></li>
+<li>Total number of dots you counted: n = ______</li>
+<li>Calculate: QCR = [(Q1 + Q3) − (Q2 + Q4)] ÷ n. Show your work. ______________________________</li>
+<li>Think about the formula. What would QCR be if <b>all</b> dots were in Q1 and Q3? If all dots were in Q2 and Q4? If the dots were spread equally in all four quadrants? ______________________________</li>
+<li>Use the words from Lesson 1. What is the direction (up, down, none)? What is the strength (strong, medium, weak, none)? ______________________________</li></ol>
+<h3>Part C. Different years, different answer? (13 min)</h3>
+<p>Now we look at only some of the years. First <b>guess</b>: is the QCR higher, lower or about the same as for 1995–2025? Then count with your partner.</p>
+<div class="tablewrap"><table><tr><th>Years</th><th>My guess (higher, lower, same)</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>n</th><th>QCR</th></tr>
+<tr><td>1995–2012</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>2010–2025</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>2013–2025</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<ol><li>In which years is the relationship the strongest? In which is it the weakest?  ______________________________</li>
+<li>In 2013–2025 the number of hives grew a lot (from about 6.6 million to about 8.8 million), but the QCR is close to zero (a little below). What does this tell you about honey production in these years? ______________________________</li>
+<li>A reporter wants to write "More hives always mean more honey." Which years could the reporter choose? Another reporter wants to write the opposite. Which years could this one choose? Is it fair to choose the years like this? What would you tell the reader? ______________________________</li></ol>
+<h3>Part D. A negative relationship (11 min)</h3>
+<p><b>Honey per hive</b> = honey production ÷ number of hives. It tells us how many kilograms of honey one hive gives in a year.</p>
+<ol><li>Guess: when the number of hives goes up, does honey per hive go up, go down, or stay the same? ______</li>
+<li>Look at the graph for 1995–2025. Count and calculate.
+<div class="tablewrap"><table><tr><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>n</th><th>QCR</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></li>
+<li>Direction and strength? Was your guess right? ______________________________</li>
+<li>Explain in your own words: what does a negative relationship mean here? ______________________________</li>
+<li>Give <b>two ideas</b> why honey per hive may be lower when there are more hives. Write "Hypothesis: we have not checked" next to each. What data could test one of them? ______________________________</li></ol>
+<h3>Part E. Is our question a good question? (16 min)</h3>
+<p>A research question should be good <b>before</b> we collect data. Here are the 8 criteria (from the MEB Grade 11 statistics book, printed p. 22):</p>
+<ol><li>The aim is clear.</li><li>The question is worth researching.</li><li>The group we study (population) is clear.</li><li>The variables are clear.</li><li>It can be answered by collecting data.</li><li>The data can show variation.</li><li>The group we focus on makes the research possible.</li><li>It is suitable for numerical (quantitative) data.</li></ol>
+<div class="tablewrap"><table><tr><th>Question</th><th>Which criteria does it NOT meet? (write the numbers)</th><th>A better question</th></tr>
+<tr><td>Version 1: "Is beekeeping important?"</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Version 2: "Do the beekeepers I know get more honey when they have more hives?"</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Version 3: "In Türkiye, from 1995 to 2025, did the years with more hives also have more honey production? (one case = one year)"</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<p>Which version is the best for our data? Why? ______________________________</p>
+<h3>Part F. Someone else's claim (7 min)</h3>
+<p>A news site wrote: <i>"From 2013 to 2025 the number of hives in Türkiye grew by about one third, but honey production did not follow. So more hives do not help honey production."</i></p>
+<ol><li>Which part is supported by the data we saw? ______________________________</li>
+<li>Which words go further than the data? ______________________________</li>
+<li>Write a better sentence. Say which years you looked at. ______________________________</li></ol>
+<h3>Part G. Exit task (7 min)</h3>
+<p>Here are eight years of data. The mean number of hives is 8.64 million. The mean honey production is 105.45 thousand tons.</p>
+<div class="tablewrap"><table><tr><th>Year</th><th>Hives (million)</th><th>Honey (thousand tons)</th><th>Quadrant (1, 2, 3 or 4)</th></tr>
+<tr><td>2018</td><td>8.11</td><td>107.9</td><td>&nbsp;</td></tr>
+<tr><td>2019</td><td>8.13</td><td>109.3</td><td>&nbsp;</td></tr>
+<tr><td>2020</td><td>8.18</td><td>104.1</td><td>&nbsp;</td></tr>
+<tr><td>2021</td><td>8.73</td><td>96.3</td><td>&nbsp;</td></tr>
+<tr><td>2022</td><td>8.98</td><td>118.3</td><td>&nbsp;</td></tr>
+<tr><td>2023</td><td>9.22</td><td>114.9</td><td>&nbsp;</td></tr>
+<tr><td>2024</td><td>8.96</td><td>95.5</td><td>&nbsp;</td></tr>
+<tr><td>2025</td><td>8.82</td><td>97.3</td><td>&nbsp;</td></tr></table></div>
+<ol><li>Count the quadrants: Q1 = ____ &nbsp; Q2 = ____ &nbsp; Q3 = ____ &nbsp; Q4 = ____ &nbsp; Calculate the QCR for these eight years. ______</li>
+<li>A friend says: "For 1995–2025 the QCR was 0.94, so adding more hives <i>makes</i> more honey." Write one or two sentences to answer your friend. ______________________________</li></ol>
+</div>
+
+<h2 id="lesson2-answer-key">Answer key</h2>
+<p class="small">Teacher only.</p>
+<div class="tablewrap"><table><tr><th>Part</th><th>Answer</th><th>Notes</th></tr>
+<tr><td>Start</td><td>One dot = one year. x = number of hives (million); y = honey production (thousand tons).</td><td>Unit of observation: a year, not a hive.</td></tr>
+<tr><td>E, Version 1</td><td>Fails 1, 4, 5, 8 (and probably 3). Better: a question with two named variables, like Version 3.</td><td>Any clear aim, population, variables and numerical data.</td></tr>
+<tr><td>E, Version 2</td><td>Fails 3 (population unclear) and 7 (a few beekeepers do not make a study possible). Better: use the national yearly data.</td><td>The group is also not chosen at random.</td></tr>
+<tr><td>E, Version 3</td><td>Meets all 8: clear aim, worth asking, population = years in Türkiye, variables named, data exist, hives and honey vary, all 31 years available, numerical.</td><td>Best for our data.</td></tr>
+<tr><td>F</td><td>Supported: hives grew from about 6.6 to about 8.8 million (about +33%) and the QCR for 2013–2025 is −0.23 and r is 0.25: both are close to zero, so there is no clear pattern (with only 13 dots, a few dots near the mean lines decide the sign). Goes further: "do not help" (weak is not none, and the data do not show cause). Better: "From 2013 to 2025, years with more hives did not clearly have more honey (QCR −0.23, r 0.25)."</td><td></td></tr></table></div>
+<h3>Counting parts (checked by calculation)</h3>
+<div class="tablewrap"><table><tr><th>Part</th><th>Answer</th><th>Notes</th></tr>
+<tr><td>B (1995–2025, hives and honey)</td><td>Q1 = 14, Q2 = 1, Q3 = 16, Q4 = 0, n = 31. QCR = (14 + 16 − 1 − 0) ÷ 31 = 29 ÷ 31 ≈ 0.94</td><td>Positive and strong. All dots in Q1 and Q3 gives +1, all in Q2 and Q4 gives −1, equal spread gives 0. The software r is about 0.92.</td></tr>
+<tr><td>C (1995–2012)</td><td>6 / 2 / 9 / 1, n = 18, QCR ≈ 0.67</td><td>r about 0.86</td></tr>
+<tr><td>C (2010–2025)</td><td>7 / 2 / 4 / 3, n = 16, QCR ≈ 0.38</td><td>r about 0.66</td></tr>
+<tr><td>C (2013–2025)</td><td>2 / 5 / 3 / 3, n = 13, QCR ≈ −0.23</td><td>r about 0.25. Of the three windows in the table, 1995–2012 is the strongest and 2013–2025 is the weakest.</td></tr>
+<tr><td>D (1995–2025, hives and honey per hive)</td><td>Q1 = 0, Q2 = 14, Q3 = 3, Q4 = 14, n = 31. QCR = (0 + 3 − 14 − 14) ÷ 31 = −25 ÷ 31 ≈ −0.81</td><td>Negative and strong. r about −0.85. In 1995 one hive gave about 17.5 kg, in 2025 about 11.0 kg.</td></tr>
+<tr><td>G</td><td>2018 Q2, 2019 Q2, 2020 Q3, 2021 Q4, 2022 Q1, 2023 Q1, 2024 Q4, 2025 Q4. Q1 = 2, Q2 = 2, Q3 = 1, Q4 = 3. QCR = (2 + 1 − 2 − 3) ÷ 8 = −0.25</td><td>Weak negative. Only eight dots, so one year can change the answer a lot.</td></tr></table></div>
+
+<h2 id="lesson2-teacher-notes">Teacher notes</h2>
+<h3>Before the lesson</h3>
+<ul><li>Practise on the lab: start year 1995, end year 2025, "Hide the numbers" ticked. Then try 1995–2012, 2010–2025, 2013–2025, and "Compare hives with: Honey per hive".</li>
+<li>The lab also shows <b>r</b> next to the QCR. Students may ask. Say: "It is a second number from the software. We use it in Lesson 3." The curriculum asks for r from software, not by formula, and uses the QCR first.</li>
+<li>The lab uses mean lines, as the curriculum does. Some textbooks use median lines. Do not mix them in class.</li>
+<li>Two years, 2011 and 2012, are close to the vertical mean line in the 1995–2025 graph. 2012 is also close to the horizontal line. If students argue about them, zoom the screen or use the "Show the year" tick and decide as a class. Points exactly on a line are not counted.</li></ul>
+<h3>What to listen for</h3>
+<ul><li>Prior belief (Garfield &amp; Ben-Zvi, pp.404–405): students expect "more hives, more honey" and may stop looking at the graph.</li>
+<li>Negative relationships are harder (same pages). Part D is the first one. Let students predict first.</li>
+<li>Counting mistakes: forgetting a dot, counting a dot twice, mixing up Q2 and Q4. Ask students to check that Q1 + Q2 + Q3 + Q4 = n.</li>
+<li>QCR is not the same as r. QCR only counts. Do not say it is "the same thing" as the correlation coefficient.</li></ul>
+<h3>Notes for each part</h3>
+<div class="tablewrap"><table><tr><th>Part</th><th>What you want students to say</th><th>If it goes differently</th></tr>
+<tr><td>A</td><td>Most guess "more hives, more honey". Some give a reason (weather).</td><td>If nobody doubts it, ask: "Does every year with more hives have more honey?"</td></tr>
+<tr><td>B</td><td>The dots go up and to the right, almost all in Q1 and Q3. QCR close to +1.</td><td>If students count differently, put the year labels on and count together. Then ask why we need a rule for dots on a line.</td></tr>
+<tr><td>C</td><td>The same variables give a different QCR in different years. In the last years honey did not follow the hives. QCR (−0.23) and r (+0.25) have different signs, but both are close to zero: say "no clear pattern" and do not read a direction from such small numbers.</td><td>If students say "the data is wrong", say: the numbers are the same, only the years we look at have changed. Ask who chose the years in the reporter question.</td></tr>
+<tr><td>D</td><td>Negative. More hives, less honey per hive. Reasons are ideas to check.</td><td>If students say "more hives cause less honey", ask: could something else change at the same time? Do not give the answer. The TEPGE report links the drop in honey in 2024 to bad weather and drought (see below).</td></tr>
+<tr><td>G</td><td>Counts above. The answer to the friend says the two go together but the data does not show why.</td><td>Accept any answer that does not use "cause" without a reason. Look for words such as "go together", "may", "other reasons".</td></tr></table></div>
+<p><b>One sentence to end the lesson:</b> "Counting in quadrants tells us the direction and strength of a pattern. It does not tell us why."</p>
+<h3>Data notes</h3>
+<ul class="small"><li>Yearly data (1993–2024): TEPGE, Arıcılık Ürün Raporu 2025, Ek Tablo 8, based on TÜİK. 2025 values are from the TÜİK table. The lab shows 1993–2025.</li>
+<li>The 2024 hive total in Ek Tablo 8 (8,815,146) looks like a printing error. New plus old hives give 8,961,975, which is the number used here and the total of the province table.</li>
+<li>Honey per hive is calculated here (honey ÷ hives). It matches the report's own yield column to about one decimal.</li>
+<li>For 2024 the TEPGE report links the fall in honey production to bad weather and drought. The report gives no reason for the drop in 2021.</li></ul>
+
+<h2 id="lesson2-check">Assumptions</h2>
+<ul class="small"><li>Timings assume a 80-minute lesson. Counting 31 dots by eye in Part B may need a little more than 3 minutes.</li>
+<li>The reasons given for the 2013–2025 pattern and for the fall in honey per hive are ideas to discuss. Only the weather and drought link for 2024 comes from the TEPGE report.</li>
+<li>The curriculum asks for r from software and uses the quadrant count first (MAT.11.1).</li>
+<li>The Statistics Lab was built with AI help (see the AI Use page).</li>
+</ul>
+</section>
+<section class="page" id="pg-lesson3" data-page="lesson3" hidden>
+<p class="eyebrow">Lesson 3 · 80 minutes</p>
+<h1>Provinces and Outliers</h1>
+<p class="lead">One year, 81 provinces. Students look for provinces that do not follow the pattern, take them out one by one, and see what happens to the quadrant count ratio and to r.</p>
+
+<h2 id="lesson3-plan">Lesson plan</h2>
+<h3>Learning goals</h3>
+<ul><li>Use the quadrant count ratio (QCR) on a larger data set (81 provinces, year 2024).</li>
+<li>Find unusual points from the graph and the numbers, not from what we already know about the provinces.</li>
+<li>Remove one point at a time and say how QCR and r change, and why. Explain that unusual does not mean wrong.</li>
+<li>See that a few provinces can show a very different pattern from the whole (small groups are risky).</li>
+<li>Read a real report backwards: who collected the data, whom does it cover, which variables, when and where (steps of the 7-step data plan).</li>
+<li>Write a first draft of the research question for the poster project (Homework 2), and check it with the 8 criteria.</li></ul>
+<h3>Before the lesson</h3>
+<ul><li>Practise on the Provinces part of the <a href="#lab">Statistics Lab</a>: hide the numbers, remove points by clicking, restore all, open the region lists.</li>
+<li>Open the Provinces part of the lab. Try "Show only these provinces" with the seven provinces in Part D and the "Zoom to the provinces shown" tick.</li>
+<li>Have the TEPGE report ready (Arıcılık Ürün Raporu 2025, printed pp. 9–11): students look at the tables and the short text about 2024. Make copies or project the pages.</li>
+<li>Print the worksheet. Homework 2 (the poster question) starts after this lesson (see the Homeworks page).</li></ul>
+<h3>Flow (80 minutes)</h3>
+<div class="tablewrap"><table class="flow"><tr><th>Time</th><th>Teacher</th><th>Students</th><th>Listen for</th></tr>
+<tr><td>0–5<br>Opening</td><td>Recalls Lesson 2: when we changed the years, the answer changed. Says: "Today we do not choose years. We look at one year, 2024, and all 81 provinces."</td><td>Part A: guess and sketch 10 dots.</td><td>Some students expect "more hives, more honey" and some doubt it.</td></tr>
+<tr><td>5–19<br>Read 81</td><td>Shows the Provinces graph with the numbers hidden. Asks: which quadrant has the most dots, and about how many? Then shows the numbers. Nobody counts 81 dots by hand.</td><td>Guess first. Then copy Q1 to Q4 from the lab, check that the four numbers add to 81, calculate QCR and write the software r.</td><td>Most dots are in one corner (Q3). Ask why: a few very big provinces move the means.</td></tr>
+<tr><td>19–35<br>Unusual points</td><td>Asks: "Which dots do not follow the pattern?" Students point first. Hover shows the name. Then removes dots one at a time and asks for a prediction before each removal.</td><td>Name two provinces. Predict QCR and r. Fill the table. Write the exit sentence of Part C.</td><td>"Remove the dots that do not fit." Unusual is a question, not an error.</td></tr>
+<tr><td>35–47<br>A small group of provinces</td><td>Types seven provinces into "Show only these provinces". Students count first. Then adds one more province (Çanakkale).</td><td>Part D: count, QCR, r. Then the same with the added province.</td><td>Surprise: one dot changes a small group a lot (r 0.86 to 0.20). Link to n and to unusual points.</td></tr>
+<tr><td>47–61<br>Read the report backwards</td><td>Gives the report pages. Asks students to predict first. Then reads the 2024 note together and walks through the 7-step questions.</td><td>Part E: predict why honey fell in 2024, then check with the report. Fill the 7-step table for the province data.</td><td>"The report is true because it is official." Ask: who collected the numbers? How do we know? What does the report not tell us?</td></tr>
+<tr><td>61–75<br>My poster question (draft)</td><td>Shows the example topics (Homeworks page). Gives a few minutes to choose and write a first question. Reminds the 8 criteria.</td><td>Part F: choose a topic, write the question, name the two measurements, check three criteria.</td><td>Categories instead of numbers; questions that need private data.</td></tr>
+<tr><td>75–80<br>Close</td><td>Introduces Homework 2 (the poster question) and what to do at home.</td><td>Hand in Part F.</td><td></td></tr></table></div>
+<p class="small">If time is short, drop Part C question 2 or the second half of Part E.</p>
+<p><b>Tools:</b> the Provinces part of the Statistics Lab. Province data are from the TEPGE beekeeping report (province tables, year 2024). The region groups are the usual 7 geographic regions of Türkiye.</p>
+<h3>Sources behind this lesson</h3>
+<p class="small">Page ranges are the printed book numbers.</p>
+<ul class="small"><li>GAISE II, pp.89–90 and pp.112–113: relationships between two numerical variables and unusual points.</li>
+<li>Garfield &amp; Ben-Zvi (2008), pp.410–415: how students think about outliers and about predicting far from the data.</li>
+<li>Burrill &amp; Ben-Zvi (2019): ideas on letting students choose and defend their own question.</li></ul>
+
+<h2 id="lesson3-worksheet">Student worksheet: Lesson 3</h2>
+<div class="ws">
+<p>Student number: ________ &nbsp; Date: ________</p>
+<h3>Words we will use</h3>
+<div class="tablewrap"><table><tr><th>Word</th><th>Meaning</th></tr>
+<tr><td>Unusual point</td><td>A dot that is far from the other dots or does not follow the pattern of the others</td></tr>
+<tr><td>Outlier</td><td>Another word for an unusual point. We do not say it is wrong. We ask why it is different.</td></tr>
+<tr><td>r</td><td>A number from −1 to +1 given by software. It tells us direction and strength of a straight-line pattern.</td></tr>
+<tr><td>Region</td><td>A group of provinces that are close to each other</td></tr></table></div>
+<h3>Part A. Guess first (7 min)</h3>
+<p>Each dot is one province in the year 2024. The x-axis is the number of hives. The y-axis is honey production in tons.</p>
+<ol><li>Do you think provinces with more hives make more honey? Circle one: <b>more honey &nbsp; less honey &nbsp; no clear pattern</b></li>
+<li>Draw about 10 dots on empty axes to show what you expect.</li></ol>
+<h3>Part B. Read all 81 provinces (13 min)</h3>
+<ol><li>Look at the graph, numbers still hidden. Which quadrant has the most dots? About how many? ______________</li>
+<li>Now the numbers are shown. Copy them from the lab: Q1 = ____ &nbsp; Q2 = ____ &nbsp; Q3 = ____ &nbsp; Q4 = ____ &nbsp; n = ____ &nbsp; (Check: Q1 + Q2 + Q3 + Q4 + dots on a line = n)</li>
+<li>QCR = [(Q1 + Q3) − (Q2 + Q4)] ÷ n = ______________________</li>
+<li>The software says r = ______</li>
+<li>Look at the graph. Where are most of the dots? Why do you think this is so? ______________________________</li></ol>
+<h3>Part C. Take points out (16 min)</h3>
+<p>Look at the graph. Choose <b>two</b> provinces that you think are unusual. Say <b>why</b> (use the graph, not what you know about the province). Before you take each one out, <b>predict</b>: will QCR go up, go down or stay about the same? Will r go up, go down or stay about the same?</p>
+<div class="tablewrap"><table><tr><th>Province taken out</th><th>Why I chose it</th><th>My prediction</th><th>Q1 / Q2 / Q3 / Q4</th><th>n</th><th>QCR</th><th>r</th></tr>
+<tr><td>none (all 81)</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>81</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>both taken out</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<ol><li>Was your prediction right? What surprised you? ______________________________</li>
+<li>A classmate says: "Take out the dots that do not fit, and the answer will be better." What would you say to your classmate? ______________________________</li>
+<li>Write one sentence: what happens to the pattern when we take out an unusual point? Use the words <b>QCR</b> or <b>r</b>. ______________________________</li></ol>
+<h3>Part D. A small group of provinces (11 min)</h3>
+<p>Someone picked seven provinces by chance: Konya, Hakkâri, Kırklareli, Ankara, Tokat, Trabzon, Sakarya. (This is one example group, not a random sample from a plan. It was found by trying.) Use "Show only these provinces" in the lab.</p>
+<ol><li>Count: Q1 = ____ Q2 = ____ Q3 = ____ Q4 = ____ &nbsp; n = ____ &nbsp; QCR = ______ &nbsp; r = ______</li>
+<li>Now add <b>one more</b> province: Çanakkale. Q1 = ____ Q2 = ____ Q3 = ____ Q4 = ____ &nbsp; n = ____ &nbsp; QCR = ______ &nbsp; r = ______</li>
+<li>What happened to the pattern? Why can one dot do this to a small group but not to 81 provinces? ______________________________</li>
+<li>If someone shows you a pattern from only seven provinces, what would you ask? ______________________________</li></ol>
+<h3>Part E. Read the report backwards (13 min)</h3>
+<p>Our province numbers come from a report by TEPGE (the Agricultural Economics and Policy Development Institute): <i>Arıcılık Ürün Raporu 2025</i>. A report is also a way of collecting data. Let us find the steps of a data plan inside it.</p>
+<ol><li><b>Predict first.</b> Honey production in Türkiye was lower in 2024 than in 2023. Write your idea about why. (Hypothesis: we have not checked.) ______________________________</li>
+<li>Now read the short text about 2024 in the report (printed p. 9) and look at the honey table (printed p. 11). What does the report say? Is it the same as your idea? ______________________________</li>
+<li>Fill the table for our <b>province data</b> (2024).
+<div class="tablewrap"><table><tr><th>Step of the data plan</th><th>What we can find from the report</th></tr>
+<tr><td>1. Tool: where do the numbers come from?</td><td>&nbsp;</td></tr>
+<tr><td>2. Population and sample: whom or what does it cover? Is it a sample?</td><td>&nbsp;</td></tr>
+<tr><td>3. Randomness: was a random sample needed?</td><td>&nbsp;</td></tr>
+<tr><td>4. Variables: names and units.</td><td>&nbsp;</td></tr>
+<tr><td>5. Where, when and by whom?</td><td>&nbsp;</td></tr>
+<tr><td>6. How is it recorded?</td><td>&nbsp;</td></tr>
+<tr><td>7. Privacy and honesty: does it show anyone's private data?</td><td>&nbsp;</td></tr></table></div></li>
+<li>Write <b>two things the report does not tell us</b> that we would like to know before we trust the numbers. ______________________________</li></ol>
+<h3>Part F. My poster question: first draft (11 min)</h3>
+<p>You will make a poster in groups of three (see the Homeworks page). Choose a topic from the menu and write a first draft of your question.</p>
+<ol><li>Topic: ______________________________</li>
+<li>Our two measurements (name and unit): ______________________ and ______________________</li>
+<li>Our question: ______________________________</li>
+<li>Check three of the 8 criteria. Which three? Write yes or not yet. ______________________________</li></ol>
+</div>
+
+<h2 id="lesson3-answer-key">Answer key</h2>
+<p class="small">Teacher only. Numbers checked by calculation (provinces, 2024, same as the lab).</p>
+<h3>New parts</h3>
+<div class="tablewrap"><table><tr><th>Part</th><th>Answer</th><th>Notes</th></tr>
+<tr><td>D, seven provinces</td><td>Konya, Hakkâri, Kırklareli, Ankara, Tokat, Trabzon, Sakarya: Q1 3, Q2 1, Q3 3, Q4 0, n = 7. QCR = (3 + 3 − 1 − 0) ÷ 7 = 0.71. r = 0.86.</td><td>No point on a mean line. The group was found by trying; say so.</td></tr>
+<tr><td>D, add Çanakkale</td><td>Q1 1, Q2 1, Q3 4, Q4 2, n = 8. QCR = (1 + 4 − 1 − 2) ÷ 8 = 0.25. r = 0.20.</td><td>Çanakkale: 96,698 hives, 2,291 t (about 23.7 kg per hive), far above the rest. With n = 8 one dot moves both means and the pattern.</td></tr>
+<tr><td>D, question 3–4</td><td>A small group is easily changed by one dot; with 81 provinces one dot matters less. Ask: how were the provinces chosen? how many? who chose?</td><td>Second example (not in the worksheet): Artvin, Hakkâri, Trabzon, Adıyaman, Sakarya, Malatya, Amasya: r 0.81, QCR 0.71; adding Çanakkale gives r 0.17, QCR 0.00.</td></tr>
+<tr><td>E, 1–2</td><td>Open prediction. The report links the fall in 2024 production (about 16.9% lower than 2023) to weather and drought; check the wording on printed p. 9 and the figure on p. 11 before class.</td><td>Hypothesis marking: the student's idea is not checked.</td></tr>
+<tr><td>E, table</td><td>1. Official statistics (TÜİK); the report (TEPGE) uses them. We do not know from the table how TÜİK collected them: a question we can ask. 2. All 81 provinces of Türkiye, 2024: the whole population, not a sample. 3. No sample, so no random choice needed (all provinces are included). 4. Number of hives, honey production in tons (and honey per hive in kg, if shown). 5. Türkiye, 2024, collected by TÜİK, compiled by TEPGE. 6. In tables by province. 7. Totals by province, no personal data; ask who is responsible and how errors are fixed.</td><td>Check against the report before class. Step 1 detail is not in the table; the honest answer is "we do not know".</td></tr>
+<tr><td>E, 4</td><td>Examples: how the hives are counted and by whom; whether hives move between provinces during the year; where honey is recorded (where made or where sold); how reliable the 2024 weather explanation is.</td><td>These are researchable questions, not facts we found.</td></tr>
+<tr><td>F</td><td>Any topic on the menu with two measurements and units. Example: "Is a paper plane with longer wings flying farther?" Wing length (cm), flight distance (m).</td><td>Check criteria 1, 4, 5 and 8 first.</td></tr></table></div>
+<h3>Counting and unusual points (checked by calculation)</h3>
+<div class="tablewrap"><table><tr><th>Part</th><th>Answer</th><th>Notes</th></tr>
+<tr><td>B (all 81)</td><td>Q1 = 16, Q2 = 1, Q3 = 54, Q4 = 10, n = 81. QCR = (16 + 54 − 1 − 10) ÷ 81 = 59 ÷ 81 ≈ 0.73. r ≈ 0.89.</td><td>Positive and strong. 54 of the 81 provinces are small in both hives and honey (Q3).</td></tr>
+<tr><td>C: Ordu out</td><td>18 / 1 / 51 / 10, n = 80. QCR = 58 ÷ 80 = 0.725 (about 0.73, the same as before). r ≈ 0.87.</td><td>Ordu has the most honey (13,001 t) and the second most hives (625,110). Taking it out makes r go down a little.</td></tr>
+<tr><td>C: Muğla out</td><td>17 / 1 / 51 / 11, n = 80. QCR = 56 ÷ 80 = 0.70. r ≈ 0.91.</td><td>Muğla has the most hives (728,913) but only 7,031 t of honey. Taking it out makes r go <b>up</b>. Good for a surprise.</td></tr>
+<tr><td>C: Ordu and Muğla out</td><td>21 / 1 / 49 / 8, n = 79. QCR = 61 ÷ 79 ≈ 0.77. r ≈ 0.86.</td><td>The two means move, so the quadrants change. QCR goes up and r goes down, so they do not always move together.</td></tr>
+<tr><td>C: the five provinces with the most hives out</td><td>22 / 2 / 41 / 11, n = 76. QCR ≈ 0.66. r ≈ 0.90.</td><td>Optional. Muğla, Ordu, Adana, Mersin, Bitlis. The pattern stays strong without them.</td></tr>
+
+</table></div>
+<h3>Part C, last question</h3>
+<p>A good answer says that the pattern changes only a little (here QCR stayed about 0.70 to 0.77 and r about 0.86 to 0.91 when one or two big provinces were taken out), or that it depends on which point we take out. An answer such as "the pattern gets better" should be asked: Better for whom?</p>
+
+<h2 id="lesson3-teacher-notes">Teacher notes</h2>
+<h3>Before the lesson</h3>
+<ul><li>All numbers below are from the lab and were checked by calculation. The lab gives the same.</li>
+<li>Do not tell students which provinces are unusual. Let them find them. Ordu, Muğla and Adana are the three provinces with the most hives or honey, but students may choose others. Accept any choice if they give a reason from the graph.</li>
+<li>This lesson uses data from one year, 2024, which was a bad year for honey in Türkiye (the TEPGE report points to weather and drought). Say this only if a student asks. Do not explain it for them.</li>
+<li>Most of the 81 dots are in a small area near the origin because a few provinces are very large. Zooming in on the lab would change the mean lines, so tell students the graph is not zoomed.</li></ul>
+<h3>What to listen for</h3>
+<ul><li>"Remove the dots that do not fit." Ask: Who decides what fits? What if the unusual point is the most interesting one? An unusual point is a question, not an error.</li>
+<li>Students may use what they know about a province ("Ordu is famous for honey"). That is fine as a second step, but first they must say what they see on the graph.</li>
+<li>QCR and r can move in different directions (Ordu and Muğla together). Do not hurry to explain. Say: "We meet this again in Lesson 4."</li>
+<li>Poster questions (Part F): expect many questions about phones and sleep. Our rule says no personal or sensitive data, so steer to the example topics. Watch for categories instead of numbers, and for questions that need more than the group can collect.</li></ul>
+<h2 id="lesson3-check">Assumptions</h2>
+<ul class="small"><li>Timings assume a 80-minute lesson.</li>
+<li>The grouping of provinces into 7 regions is the usual geographic grouping, not an official list.</li>
+<li>Source page numbers are ranges from the books.</li>
+<li>The reason for the 2024 drop in honey comes from the TEPGE report. Other years were not checked.</li>
+</ul>
+</section>
+<section class="page" id="pg-lesson4" data-page="lesson4" hidden>
+<p class="eyebrow">Lesson 4 · 80 minutes</p>
+<h1>Chocolate and Nobel Prizes</h1>
+<p class="lead">A famous scatter plot says that countries that eat more chocolate have more Nobel winners. Students count quadrants, read r, remove one unusual country, tell four stories about the pattern, and check two claims. The big idea: a scatter plot shows that numbers go together, not why.</p>
+
+<h2 id="lesson4-plan">Lesson plan</h2>
+<h3>Learning goals</h3>
+<ul><li>Count the dots in the four quadrants, calculate QCR and compare it with the r from software.</li>
+<li>Say what happens to r and QCR when one unusual point is removed, and why the two numbers can move in different directions.</li>
+<li>Explain that "unusual" does not mean "wrong": do not delete a point only because it is far from the others.</li>
+<li>Give four possible stories for a pattern (cause, reverse cause, third variable, coincidence) and say that a scatter plot cannot choose between them.</li>
+<li>Check a headline and an AI-written claim, and write a better sentence.</li>
+<li>Look at the 7-step data plan again: how a sample is chosen (item 3) and why it must be random and objective.</li></ul>
+<h3>Before the lesson</h3>
+<ul><li>Open the <a href="#lab">Lab</a>, tab <b>Chocolate &amp; Nobel</b>. Tick "Hide the numbers" before the class comes in. Try "Remove Sweden" and the internet-users x-axis once.</li>
+<li>Print the worksheet. Check the data card: Messerli's own paper reports r = 0.791; our 23-country data set gives r = 0.80. Say this to the class so nobody is surprised.</li>
+</ul>
+<h3>Flow (80 minutes)</h3>
+<div class="tablewrap"><table class="flow"><tr><th>Time</th><th>Teacher</th><th>Students</th><th>Listen for</th></tr>
+<tr><td>0–7<br>A. Notice and wonder</td><td>Asks: do countries that eat more chocolate have more Nobel winners per person? Hands out the worksheet.</td><td>Circle yes / no / not sure. Sketch about 8 expected dots on empty axes (A1–A2).</td><td>"Yes, because rich countries eat chocolate." "No, it is silly." Both are guesses, not data.</td></tr>
+<tr><td>7–20<br>B. Count and read</td><td>Shows the lab with the numbers hidden. Explains the dashed lines are the two means. Gives time to count. Then shows the numbers.</td><td>Count Q1–Q4 (B1), calculate QCR (B2), read r, find the top countries (B3), finish the sentence (B4).</td><td>Counting mistakes for dots near a line (Finland, France, Netherlands). "More chocolate makes more Nobel": ask "Does the graph tell us why?"</td></tr>
+<tr><td>20–33<br>C. One unusual point</td><td>Asks the class to guess before using the lab. Then clicks Remove Sweden.</td><td>Hover, name the unusual country (C1). Guess up/down/same for r and QCR, then fill the table (C2). Explain why they differ (C3). Answer C4.</td><td>Many students expect both numbers to go the same way. r goes up, QCR goes down: the surprise is the lesson.</td></tr>
+<tr><td>33–49<br>D. Four stories</td><td>Writes the four stories on the board. Changes the x-axis to internet users in the lab.</td><td>Write one sentence for each story (D1). Fill the three r values (D2). Discuss D3 and D4.</td><td>"Internet users cause Nobel." Explain: internet use may only stand for something else (wealth, education).</td></tr>
+<tr><td>49–61<br>E. Claim Detective</td><td>Shows the two claims. Walks around.</td><td>Write OK / NOT OK, what is wrong, a better sentence. Circle the words they do not trust in Claim 2.</td><td>"The AI said it, so it is right." Ask: which part is data and which part is a story?</td></tr>
+<tr><td>61–72<br>7-step plan (F)</td><td>Brings back the 7-step data plan on the board. Asks: these 23 countries were not chosen by us. Who chose them? Is the sample random? What does that change?</td><td>Discuss in pairs. Write one sentence on the Part F line.</td><td>"A big data set is always good" or "random means careless". Link to the poster: students will choose their own sample.</td></tr>
+<tr><td>72–80<br>G. Exit</td><td>Collects the exit sentence.</td><td>Complete G1 and G2.</td><td>A good G1: "a scatter plot can show that two numbers go up together, but it cannot show why."</td></tr></table></div>
+<p class="small">If time is short, shorten D3, drop Claim 2, or move Part F to the start of Lesson 5.</p>
+<h3>Link to the poster (homework)</h3>
+<p>This lesson has no separate homework. Students continue with <b>Homework 3</b> (see the Homeworks page).</p>
+
+<h2 id="lesson4-worksheet">Student worksheet: Lesson 4</h2>
+<div class="ws">
+<p>Student number: ________ &nbsp; Date: ________</p>
+<h3>Chocolate and Nobel Prizes</h3>
+<p><b>Data card.</b> Data: 23 countries (a textbook data set based on a 2012 paper by Franz Messerli). <b>Chocolate</b> = kg eaten per person in one year. <b>Nobel</b> = Nobel laureates per 10 million people. <b>Internet</b> = internet users per 100 people. One dot = one country. Messerli's own paper found r = 0.791. Our data set gives a slightly different number.</p>
+<h3>Words we will use</h3>
+<div class="tablewrap"><table><tr><th>Word</th><th>Meaning</th></tr>
+<tr><td>Cause</td><td>One thing makes the other happen.</td></tr>
+<tr><td>Third variable</td><td>Another thing that may change both numbers.</td></tr>
+<tr><td>Coincidence</td><td>It happened by chance.</td></tr>
+<tr><td>Unusual point</td><td>A dot far from the others. Unusual does not mean wrong.</td></tr></table></div>
+<h3>Part A. Notice and wonder (7 min)</h3>
+<ol><li>Do countries that eat more chocolate have more Nobel prizes per person? Circle: <b>yes / no / not sure</b>. Why? ______________________________</li>
+<li>On empty axes (chocolate on the x-axis, Nobel on the y-axis) draw about 8 dots for what you expect.</li></ol>
+<h3>Part B. Count and read (13 min)</h3>
+<p>Your teacher shows the graph with the numbers hidden. The dashed lines are at the mean chocolate and the mean Nobel number.</p>
+<ol><li>Count the dots in each quadrant. Q1 ____ &nbsp; Q2 ____ &nbsp; Q3 ____ &nbsp; Q4 ____ &nbsp; n = ____ (no dot is on a line).</li>
+<li>QCR = [(Q1 + Q3) − (Q2 + Q4)] ÷ n = ________. Show your work. Software r = ________.</li>
+<li>Which country has the most chocolate? ________ Which has the most Nobel prizes per person? ________</li>
+<li>Finish: "As chocolate goes up, the Nobel number ________. The relationship is ________ (direction) and ________ (strength). For these 23 countries, this means ______________________________."</li></ol>
+<h3>Part C. One unusual point (13 min)</h3>
+<ol><li>Hover on the dots. Which dot is farthest from the pattern? Which country? Why do you think it is far? ______________________________</li>
+<li>Guess first. If we remove this country, will r go <b>up / down / stay about the same</b>? Will QCR go <b>up / down / stay about the same</b>? Then use the lab (Remove Sweden) and fill in.
+<div class="tablewrap"><table><tr><th></th><th>Before</th><th>After</th></tr><tr><td>r</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>QCR</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>n</td><td>23</td><td>22</td></tr></table></div></li>
+<li>r and QCR did not move the same way. What could be the reason? (Hint: QCR counts dots. What else does r use? Did the mean lines move?) ______________________________</li>
+<li>Should we delete this country for ever? <b>Yes / No</b>. Why? ______________________________</li></ol>
+<h3>Part D. Four stories (16 min)</h3>
+<p>Two numbers can go up together for different reasons.</p>
+<ol><li>Write one sentence for each story.<br>Story 1: Chocolate → Nobel. "______________________________"<br>Story 2: Nobel → Chocolate. "______________________________"<br>Story 3: A third variable changes both. Name one third variable: ____________<br>Story 4: Coincidence (just chance). "______________________________"</li>
+<li>In the lab, change the x-axis to internet users. Fill in:
+<div class="tablewrap"><table><tr><th>Pair</th><th>r</th></tr><tr><td>chocolate and Nobel</td><td>&nbsp;</td></tr><tr><td>internet users and Nobel</td><td>&nbsp;</td></tr><tr><td>chocolate and internet users</td><td>&nbsp;</td></tr></table></div></li>
+<li>Internet use is probably not the real cause of anything here. What could internet users stand for? What other third variables could there be? ______________________________</li>
+<li>Can a scatter plot tell us which story is true? <b>Yes / No</b>. Explain in one sentence. ______________________________</li></ol>
+<h3>Part E. Claim Detective (11 min)</h3>
+<p>For each claim write <b>OK</b> or <b>NOT OK</b>. If it is not OK, say what is wrong and write a better sentence.</p>
+<div class="tablewrap"><table><tr><th>#</th><th>Claim</th><th>OK / NOT OK and why</th><th>A better sentence</th></tr>
+<tr><td>1</td><td>Newspaper headline: "Eat chocolate to win a Nobel! A study found r = 0.80 for chocolate and Nobel prizes."</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>2</td><td>An AI chatbot wrote: "Türkiye's growing number of hives has driven honey production higher. The near-perfect correlation of 0.93 between 1993 and 2025 proves that adding more hives is always the best way to get more honey."</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<p>For Claim 2, circle every word you do not trust: <b>driven &nbsp; near-perfect &nbsp; proves &nbsp; always &nbsp; best</b>. What is one thing the AI did not tell us? ______________________________</p>
+<h3>Part F. Our data plan (11 min)</h3>
+<p>In this lesson we did not choose the 23 countries. Someone else did. Think about the sample (item 3 of the 7-step plan). Who chose these countries? Is the sample random? Why does it matter when we choose a sample for our own poster? ______________________________</p>
+<h3>Part G. Exit (7 min)</h3>
+<ol><li>"A scatter plot can show ______________________________, but it cannot show ______________________________."</li>
+<li>To find out if chocolate really helps people win Nobel prizes, what would we need to know or do? ______________________________</li></ol>
+
+<p class="small">Sources: Triola (2018), Elementary Statistics, 13th ed., via the R package kustats; Messerli (2012), NEJM 367(16); Prinz (2020), Social Sciences &amp; Humanities Open 2:100082, Table 2 (printed p. 3); MEB Grade 11 statistics book, printed p. 36 (an outlier changes r).</p>
+</div>
+
+<h2 id="lesson4-answer-key">Answer key</h2>
+<p class="small">Teacher only. All numbers were checked by calculation (23 countries, data set ds16).</p>
+<div class="tablewrap"><table><tr><th>Part</th><th>Answer</th><th>Notes</th></tr>
+<tr><td>A</td><td>No right or wrong answer.</td><td>A prediction, not data.</td></tr>
+<tr><td>B1–B2</td><td>Q1 8, Q2 1, Q3 12, Q4 2, n = 23. QCR = (8 + 12 − 1 − 2) ÷ 23 = 17 ÷ 23 = 0.74. r = 0.80.</td><td>Hard dots: Finland and France (Q4), Netherlands (Q2).</td></tr>
+<tr><td>B3</td><td>Most chocolate: Switzerland (11.9; Germany 11.6). Most Nobel: Sweden (31.9; Switzerland 31.5).</td><td>Values per person per year / per 10 million.</td></tr>
+<tr><td>B4</td><td>Goes up; positive; strong (r above 0.70); "countries that eat more chocolate tend to have more Nobel winners per person in this data".</td><td>Tends to, not makes.</td></tr>
+<tr><td>C1</td><td>Sweden.</td><td>Far above the pattern.</td></tr>
+<tr><td>C2</td><td>r 0.80 to 0.875 (up). QCR 0.74 to 0.64 (down). n 23 to 22. Quadrants 7 / 2 / 11 / 2.</td><td>Many students predict QCR up: a good surprise.</td></tr>
+<tr><td>C3</td><td>r uses how far dots are from a line; QCR only uses the quadrant. Sweden was far from the line, so r rises. Without it fewer dots agree with the pattern and the mean lines move, so QCR falls.</td><td></td></tr>
+<tr><td>C4</td><td>No. It is a real country and real prizes. Unusual is not wrong. If removed, say so and give the reason.</td><td></td></tr>
+<tr><td>D1</td><td>Examples. S1: "Chocolate has substances that help the brain." S2: "Countries with many Nobel winners are rich and buy more chocolate." S3: "Rich countries spend more on research and also eat more chocolate." S4: "With only 23 countries, a pattern can come by chance."</td><td>Any sensible story.</td></tr>
+<tr><td>D2</td><td>Chocolate and Nobel 0.80; internet and Nobel 0.70; chocolate and internet 0.66.</td><td>Without Sweden: internet and Nobel 0.68.</td></tr>
+<tr><td>D3</td><td>Internet may stand for wealth, development, education, research money. Other third variables: GDP, research spending, years in school, population.</td><td>These are hypotheses; this data set cannot test them.</td></tr>
+<tr><td>D4</td><td>No. A scatter plot shows that two numbers go together, not why. To test a cause we need other data or an experiment.</td><td></td></tr>
+<tr><td>E, Claim 1</td><td>NOT OK. r does not show cause; country-level data, 23 countries, third variables. Better: "In 23 countries, those that eat more chocolate tend to have more Nobel winners per person, but this does not show that chocolate is the reason."</td><td></td></tr>
+<tr><td>E, Claim 2</td><td>NOT OK. Do not trust: driven, proves, always, best (near-perfect is an exaggeration: 0.93 is not perfect). The AI did not say who chose the years, what else changes honey (disease, weather, honey per hive), and that cause is not shown.</td><td>Better: "From 1993 to 2025, years with more hives also had more honey (r = 0.93). This does not show that more hives caused it."</td></tr>
+<tr><td>F</td><td>The authors chose countries with data; not random; random means each country has the same chance; objective means not chosen to get a wanted result.</td><td>Link to the poster sample.</td></tr>
+<tr><td>G1</td><td>"That two numbers go up together / how strong the link is; why they go together (the cause)."</td><td></td></tr>
+<tr><td>G2</td><td>Data about people (what each laureate eats), an experiment, control for other variables (money, research), more countries and years.</td><td>Prinz (2020): only country-level totals, no individual data.</td></tr>
+
+</table></div>
+
+<h2 id="lesson4-teacher-notes">Teacher notes</h2>
+<h3>Before the lesson</h3>
+<ul><li>The data are real country numbers from a published data set, but the pattern is a famous example of correlation without proof of cause. Do not present chocolate as the answer. The aim is to practise careful claims.</li>
+<li>r is read from software. QCR is counted by hand. The mean lines in the lab are drawn from the dots that are still on the plot, so they move when Sweden is removed.</li>
+<li>Our data give r = 0.80 (0.801). Messerli's paper reports 0.791 for its own data version. Tell students that two sources can give slightly different numbers for the same idea.</li>
+<li>Claim 2 was written by an AI (Claude) on purpose with mistakes. The worksheet says so. It is listed on the AI Use page.</li>
+<li>Sweden: it is a real country with real Nobel winners. Removing it is a test, not a correction. One teacher hypothesis (not investigated): the Nobel Prize is awarded in Sweden. Do not say this as a fact.</li></ul>
+<h3>Why r goes up and QCR goes down (Part C)</h3>
+<p>Sweden is far above the straight-line pattern. r uses distances, so removing it makes the dots closer to a line and r rises (0.80 to 0.875). QCR only counts which quadrant each dot is in. Sweden was a Q1 dot that agreed with the pattern; without it there is one fewer agreeing dot, and the mean lines move, so QCR falls (0.74 to 0.64).</p>
+<h3>What to listen for</h3>
+<ul><li>"More chocolate makes more Nobel": ask "Does the graph tell us why?"</li>
+<li>"Delete Sweden, it is wrong": unusual is not wrong. If we remove it, we must say so and give the reason.</li>
+<li>"Internet users cause Nobel": this is a misreading of Story 3. Internet use may stand for wealth or education.</li>
+<li>"The AI said it": the main point of Claim 2.</li></ul>
+<h3>Sample and random choice (Part F)</h3>
+<p>Possible answers: the authors picked countries with data available (not random); a random sample would give each country the same chance; objectivity means the choice does not depend on what we want the result to be. Link to the poster: students choose their own sample.</p>
+
+<h2 id="lesson4-check">Assumptions</h2>
+<ul class="small"><li>Timings assume a 80-minute lesson.</li>
+<li>The chocolate data set (Triola, via kustats) is a textbook data set; check its licence before sharing it outside the class.</li>
+<li>r measures straight-line patterns only; this is said in the lesson 3 word list and used again in Homework 4.</li>
+</ul>
+</section>
+<section class="page" id="pg-lesson5" data-page="lesson5" hidden>
+<p class="eyebrow">Lesson 5 · 80 minutes</p>
+<h1>Penguins: Look Inside the Groups</h1>
+<p class="lead">One data set, real and a little messy. Students prepare the data, read a strong pattern (flipper and body mass), then meet a pattern that changes sign when the penguins are split by species. The big idea: r is a summary of a mixture, so look at the groups. This lesson is also the toolbox for Homework 4.</p>
+
+<h2 id="lesson5-plan">Lesson plan</h2>
+<h3>Learning goals</h3>
+<ul><li>Prepare a data set for analysis: find missing values, decide what to do, and write it down.</li>
+<li>Read a strong positive pattern: quadrant counts, QCR, and r from software.</li>
+<li>Explain why an overall pattern can change sign inside the groups (a mixture).</li>
+<li>Write a finding card: what we found, how sure we are, and what we cannot say.</li>
+<li>Choose a tool for a question (table, scatter plot, QCR, r), as the toolbox for Homework 4.</li></ul>
+<h3>Before the lesson</h3>
+<ul><li>Open the <a href="#lab">Lab</a>. Practise the <b>Guess r</b> tab (warm-up) and the <b>Penguins</b> tab: choose x and y, tick "Colour by species", "Hide the numbers".</li>
+<li>Print the worksheet. Make sure students know the data card words (species, island, bill, flipper).</li>
+</ul>
+<h3>Flow (80 minutes)</h3>
+<div class="tablewrap"><table class="flow"><tr><th>Time</th><th>Teacher</th><th>Students</th><th>Listen for</th></tr>
+<tr><td>0–11<br>A. Guess r</td><td>Shows the six made-up graphs in the Lab (Guess r tab), r hidden. Reveals r each time (A 0.92, B −0.85, C 0.25, D 0.60, E −0.40, F 0.05).</td><td>Write a guess for r for each graph, then the real r.</td><td>Guesses too low for strong patterns; the minus sign forgotten.</td></tr>
+<tr><td>11–21<br>B. Know and prepare the data</td><td>Gives the data card. Shows the table: 344 rows. Asks: is every row usable?</td><td>Find the missing values (B1–B3). Decide what to do and write it in the data diary.</td><td>"Delete the whole table." "Put zero." Real data is not always clean.</td></tr>
+<tr><td>21–37<br>C. Flipper and body mass</td><td>Asks for a guess first. Shows the plot with numbers hidden.</td><td>Predict the pattern (C1). Count Q1–Q4 (C2). QCR (C3). Read r from software (C4). Write a sentence (C5).</td><td>Causal words ("big flippers make heavy penguins"). Ask: what else could be going on?</td></tr>
+<tr><td>37–56<br>D. Bill length and bill depth</td><td>Asks: if bills are longer, are they deeper? Shows the plot.</td><td>Predict the sign (D1). Read overall r and QCR (D2). Turn on species colours (D3). Read the three species rows (D4). Explain (D5).</td><td>Surprise: the overall r is negative, inside each species it is positive. Many students will say "the data is wrong".</td></tr>
+<tr><td>56–69<br>E. Finding card and tool card</td><td>Models one finding card. Shows the tool card.</td><td>Write the three-sentence finding card (E1). Complete the tool card (E2).</td><td>"We proved…". Ask for "tends to", "in these penguins".</td></tr>
+<tr><td>69–80<br>F. Exit</td><td>Collects exit sentences. Introduces Homework 4.</td><td>Complete F1–F2.</td><td>A good F1: "A single r can hide groups. I must look inside groups."</td></tr></table></div>
+<p class="small">If time is short, drop E2 (tool card) and give it at the start of Homework 4.</p>
+<h3>Link to the poster (homework)</h3>
+<p>This lesson is the toolbox for <b>Homework 4</b>: choose a tool, analyse, write the finding card. See the Homeworks page. At the end of the lesson, show the Lab part <b>My data</b> (press "Try an example") for a few minutes, so that students know how to paste their own table, take a point out and read QCR and r at home.</p>
+
+<h2 id="lesson5-worksheet">Student worksheet: Lesson 5</h2>
+<div class="ws">
+<p>Student number: ________ &nbsp; Date: ________</p>
+<h3>Part A. Guess r (11 min)</h3>
+<div class="tablewrap"><table><tr><th>Graph</th><th>My guess for r</th><th>Real r</th></tr>
+<tr><td>1</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>2</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>3</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>4</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>5</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>6</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<p>Which guess was furthest from the real r? Why? ______________________________</p>
+<h3>Part B. Know and prepare the data (11 min)</h3>
+<p><b>Data card.</b> Palmer penguins: 344 penguins from three islands. Species: Adelie, Chinstrap, Gentoo. Bill length and bill depth (mm), flipper length (mm), body mass (g), sex. One row = one penguin. Some numbers are missing.</p>
+<ol><li>How many rows have <b>no measurements</b> at all? ____ How many rows have <b>no sex</b> written? ____</li>
+<li>For a scatter plot of two measurements, which rows can we draw? How many are left? ____</li>
+<li>Write in the data diary: what you found, what you did, and why.
+<div class="tablewrap"><table><tr><th>What I found</th><th>What I did</th><th>Why</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></li></ol>
+<h3>Part C. Flipper length and body mass (16 min)</h3>
+<ol><li>Guess first. If flippers are longer, is the body mass higher or lower? How strong? ______________________________</li>
+<li>Count the dots: Q1 ____ Q2 ____ Q3 ____ Q4 ____ n = ____</li>
+<li>QCR = [(Q1 + Q3) − (Q2 + Q4)] ÷ n = ________</li>
+<li>r from software: ________</li>
+<li>Finish: "Penguins with longer flippers tend to ________. The pattern is ________ (direction) and ________ (strength)."</li></ol>
+<h3>Part D. Bill length and bill depth (19 min)</h3>
+<ol><li>Guess first. If a bill is longer, will it be deeper or less deep? Circle: <b>deeper / less deep / no pattern</b>.</li>
+<li>All penguins together: r = ________ &nbsp; QCR = ________</li>
+<li>Now colour the dots by species.</li>
+<li>Inside each species:
+<div class="tablewrap"><table><tr><th>Species</th><th>QCR</th><th>r</th></tr><tr><td>Adelie</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Chinstrap</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Gentoo</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></li>
+<li>The overall r and the species r are different. Why do you think this happens? (Hint: look at where the three colours sit on the plot.) ______________________________</li></ol>
+<h3>Part E. Finding card and tool card (11 min)</h3>
+<ol><li>Write a finding card for Part C or Part D (three sentences).<br>What did we find? ______________________________<br>How sure are we? ______________________________<br>What can we <b>not</b> say? ______________________________</li>
+<li>Tool card: write which tool you would choose, and why.
+<div class="tablewrap"><table><tr><th>My question</th><th>Tool (table, scatter plot, QCR, r)</th><th>Why</th></tr>
+<tr><td>Are two measurements going up together?</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>How strong is the pattern?</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Does one group behave differently?</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></li></ol>
+<h3>Part F. Exit (7 min)</h3>
+<ol><li>"A single r can ______________________________. So I must ______________________________."</li>
+<li>One thing I will do in Homework 4: ______________________________</li></ol>
+<p class="small">Data: Palmer penguins, 344 rows (copy from the seaborn data repository). Original: Gorman, Williams and Fraser (2014). MEB Grade 11 statistics book, printed p. 26 (preparing data for analysis).</p>
+</div>
+
+<h2 id="lesson5-answer-key">Answer key</h2>
+<p class="small">Teacher only. All numbers were checked by calculation (342 complete rows, data copy from seaborn).</p>
+<div class="tablewrap"><table><tr><th>Part</th><th>Answer</th><th>Notes</th></tr>
+<tr><td>A</td><td>Lab graphs A–F: 0.92, −0.85, 0.25, 0.60, −0.40, 0.05.</td><td>Made-up data (not bees); the lab draws them the same way each time.</td></tr>
+<tr><td>B1–B2</td><td>No measurements: 2 rows. No sex: 11 rows (2 of them are the same rows as above). 342 rows can be drawn.</td><td>Other columns are complete.</td></tr>
+<tr><td>B3</td><td>Example: "2 rows had no measurements. I did not draw them. 9 rows had no sex but all measurements; I kept them. I did not use zero."</td><td>Any clear, honest diary line.</td></tr>
+<tr><td>C1</td><td>Higher; strong.</td><td></td></tr>
+<tr><td>C2–C4</td><td>Q1 126, Q2 23, Q3 171, Q4 22, n = 342. QCR = (126 + 171 − 23 − 22) ÷ 342 = 252 ÷ 342 = 0.74. r = 0.87.</td><td>No dot is on a mean line.</td></tr>
+<tr><td>C5</td><td>"Penguins with longer flippers tend to be heavier. Positive and strong."</td><td>Within species: r 0.47 (Adelie), 0.64 (Chinstrap), 0.70 (Gentoo).</td></tr>
+<tr><td>D1</td><td>No right or wrong answer. Many say deeper.</td><td></td></tr>
+<tr><td>D2</td><td>Overall r = −0.24, QCR = −0.37 (Q 61 / 121 / 46 / 114).</td><td>Weak negative.</td></tr>
+<tr><td>D4</td><td>Adelie: QCR 0.23, r 0.39. Chinstrap: QCR 0.62, r 0.65. Gentoo: QCR 0.56, r 0.64.</td><td>All positive.</td></tr>
+<tr><td>D5</td><td>The three species are at different places: Gentoo have long, shallow bills and Adelie have short, deeper bills, so the groups together make a downward pattern. Inside each group the pattern goes up. The overall r mixes the groups.</td><td>Keep "tends to".</td></tr>
+<tr><td>E1</td><td>Example (Part D): "Overall, bill length and depth go in opposite directions (r −0.24). Inside each species they go together (r 0.39 to 0.65). We cannot say why, and we only looked at three species from one set of islands."</td><td></td></tr>
+<tr><td>E2</td><td>Table and scatter plot to see the pattern; QCR or r for strength; colour by group to find different groups.</td><td></td></tr>
+<tr><td>F1–F2</td><td>"A single r can hide groups. So I must look inside groups." Homework 4: any honest plan.</td><td></td></tr>
+</table></div>
+
+<h2 id="lesson5-teacher-notes">Teacher notes</h2>
+<h3>Before the lesson</h3>
+<ul><li>The data are real measurements, but the copy is from a public repository. Say so, and do not claim it is the original file.</li>
+<li>Missing values: 344 rows in total. 2 rows have no measurements (and no sex). 11 rows have no sex in total, so 9 rows have measurements but no sex. For flipper, mass, and bill plots, 342 rows are usable. Sex is not used in the plots, so the 9 rows are kept. Decision to teach: keep, note, do not use zero.</li>
+<li>The simple penguin picture in the Lab is original and AI-made (see the AI Use page).</li>
+<li>r only measures straight-line patterns. If a curved pattern appears (Homework 4), say this.</li>
+</ul>
+<h3>Why the sign changes (Part D)</h3>
+<p>Gentoo penguins have long and shallow bills. Adelie penguins have short and deeper bills. The three species sit at different places on the plot, and the pattern across the groups goes down. Inside each species, longer bills are deeper (positive). The overall r mixes the between-group pattern with the within-group pattern. Take care: say "in these penguins", not "in all penguins".</p>
+<h3>What to listen for</h3>
+<ul><li>"The overall r is wrong": it is correct for the whole group, but it describes a mixture.</li>
+<li>"Big flippers make heavy penguins": ask what else (species, sex, age).</li>
+<li>Students who delete rows without writing it in the data diary.</li></ul>
+
+<h2 id="lesson5-check">Assumptions</h2>
+<ul class="small"><li>Timings assume a 80-minute lesson.</li>
+<li>The penguin data are a copy from the seaborn repository; check its licence before sharing it outside the class.</li>
+<li>r measures straight-line patterns only; this is said in the Lesson 3 word list and used again in Homework 4.</li>
+</ul>
+</section>
+<section class="page" id="pg-lesson6" data-page="lesson6" hidden>
+<p class="eyebrow">Lesson 6 · 80 minutes</p>
+<h1>Poster Session</h1>
+<p class="lead">Eight groups present their posters in a gallery walk with two rounds. Students give each other feedback with a peer review card, question five claims together, and check their own poster with the rubric. This lesson teaches nothing new: it is the place to use what Lessons 1–5 taught.</p>
+
+<h2 id="lesson6-plan">Lesson plan</h2>
+<h3>Learning goals</h3>
+<ul><li>Present a poster in two minutes: question, data, graph, what we found, how sure we are, what we cannot say.</li>
+<li>Question other groups' results with kindness and a reason (MAT.11.1.2).</li>
+<li>Find the sentence in a claim that goes beyond the data, and write a better one.</li>
+<li>Check your own poster with the rubric (evaluate, MAT.11.1.1 g).</li>
+<li>Say what a scatter plot, QCR and r can show, and what they cannot.</li></ul>
+<h3>Before the lesson</h3>
+<ul><li>Every group has a PowerPoint poster: shown on a screen or laptop, and printed on A3 if possible. Check there is wall or desk space for 8 posters.</li>
+<li>Print the worksheet, one set of peer review cards per student (see Part B), and the rubric (Homeworks page).</li>
+<li>Paper plane group: they can bring planes so visitors can test them (live check: "does our result hold with your throws?"). Plan a small, safe area.</li>
+<li>Decide the room set-up: 8 posters, a clear walking route. Decide how to move students at the time signal.</li></ul>
+<h3>Flow (80 minutes)</h3>
+<div class="tablewrap"><table class="flow"><tr><th>Time</th><th>Teacher</th><th>Students</th><th>Listen for</th></tr>
+<tr><td>0–7<br>Set-up</td><td>Explains the roles and the route. Gives each group a number.</td><td>Presenters stand at their poster. Walkers get cards. Part A (pitch notes) is done at home or in the first minutes.</td><td>Students who have not decided who presents first.</td></tr>
+<tr><td>7–27<br>Round 1</td><td>Each poster: one presenter stays and talks for about 2 minutes to each small group that comes. The two walkers visit three posters, about 4 minutes each. Signals when to move.</td><td>Presenter: tells the pitch. Walkers: ask one question, fill a peer review card at each poster.</td><td>Presenters who read the whole poster aloud. Walkers who say only "nice".</td></tr>
+<tr><td>27–47<br>Round 2</td><td>Roles change: a new presenter in each group. Visitors go to other posters.</td><td>Same as Round 1, with a different poster and a different role.</td><td>Better pitches than in Round 1? Questions about "sure or not sure".</td></tr>
+<tr><td>47–60<br>Claim Detective together</td><td>Shows five claims (about the bee data). Each group takes one claim. Reports back.</td><td>Part C: OK or NOT OK, what is wrong, a better sentence.</td><td>"Correlation means cause." "No pattern means no relationship." "The AI said it."</td></tr>
+<tr><td>60–72<br>Closing</td><td>Asks: what can r tell us and what can it not tell us? Hands out the self-check.</td><td>Part D: rubric self-assessment, one thing to improve, exit sentence.</td><td>"A pattern means one causes the other" becoming "they go together; we need more to say why".</td></tr>
+<tr><td>72–80<br>Share</td><td>Collects one idea from each group. Says the last sentence of the unit.</td><td>Say one new idea or one thing they would change.</td><td></td></tr></table></div>
+<p class="small">If time is short: one round instead of two, or only three of the five claims. If 8 posters are too many for the walking route, split into two rooms (4 posters each).</p>
+<h3>Link to the unit</h3>
+<p>The posters come from the poster project (Homeworks page): each group collects its own data. The example topics are paper plane, pendulum and cooling water; groups may choose others.</p>
+<p><b>Tools:</b> the posters, the peer review card, the five claims. The Lab is not needed.</p>
+
+<h2 id="lesson6-worksheet">Student worksheet: Lesson 6</h2>
+<div class="ws">
+<p>Student number: ________ &nbsp; Date: ________ &nbsp; Our group number: ____ &nbsp; Our poster topic: ______________</p>
+<h3>Part A. Our two-minute pitch: notes</h3>
+<p>Use short words. Do not read the poster aloud. Fill the frame.</p>
+<ol><li>Our question is: ______________________________</li>
+<li>We measured (or used data about): ______________________ and ______________________ (units: ____ , ____). We had ____ cases.</li>
+<li>Our graph shows: ______________________________</li>
+<li>We found (direction, strength, QCR, r): ______________________________</li>
+<li>We are sure about: ______________________ &nbsp; We are not sure about: ______________________</li>
+<li>We cannot say: ______________________________</li></ol>
+<h3>Part B. Peer review card (one card for each poster you visit)</h3>
+<p>Poster number: ____ &nbsp; Topic: ______________</p>
+<div class="tablewrap"><table><tr><th>Choose <b>two</b> of the 8 criteria (write the numbers) and say yes or not yet</th><th>&nbsp;</th></tr>
+<tr><td>Criterion ____</td><td>yes / not yet. Why? ______________________________</td></tr>
+<tr><td>Criterion ____</td><td>yes / not yet. Why? ______________________________</td></tr></table></div>
+<ol><li>One sentence on the poster that goes <b>beyond the data</b> (or: I could not find one, because ______): ______________________________</li>
+<li>One thing that is good (be specific): ______________________________</li>
+<li>One question for the group: ______________________________</li></ol>
+<p class="small">Rules: be kind, be specific, give a reason. Say "I wonder" or "I noticed", not "you are wrong".</p>
+<h3>Part C. Claim Detective together (13 min)</h3>
+<p>Your group has claim number ____. Write <b>OK</b> or <b>NOT OK</b>. If it is not OK, say what is wrong and write a better sentence.</p>
+<div class="tablewrap"><table><tr><th>#</th><th>Claim</th><th>OK / NOT OK and why</th><th>A better sentence</th></tr>
+<tr><td>1</td><td>"The r for hives and honey (1995–2025) is 0.92, so more hives cause more honey."</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>2</td><td>"For 2013–2025 the r is 0.25, so there is no relationship between hives and honey."</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>3</td><td>"In 2024, provinces with more hives had more honey. So if a province adds 100,000 hives, its honey will go up."</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>4</td><td>"The r for hives and honey per hive is −0.85. This means that 85 percent of hives lose honey."</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>5</td><td>"In the Black Sea region r is 0.97 and in all of Türkiye it is 0.89. So Black Sea beekeepers are the best."</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<h3>Part D. Looking back at our poster (11 min)</h3>
+<ol><li>Circle one level for each row of the rubric (see the Homeworks page): Question: 1 / 2 / 3 &nbsp; Plan and data: 1 / 2 / 3 &nbsp; Analysis: 1 / 2 / 3 &nbsp; Interpretation: 1 / 2 / 3 &nbsp; Feedback to others: 1 / 2 / 3</li>
+<li>One thing we would change after the feedback we got: ______________________________</li>
+<li>Finish: "A scatter plot can show ______________________________. r can tell us ______________________________. They cannot tell us ______________________________."</li></ol>
+</div>
+
+<h2 id="lesson6-answer-key">Answer key</h2>
+<p class="small">Teacher only. Numbers: hives and honey in Türkiye (1995–2025, yearly) and provinces (2024); checked by calculation.</p>
+<div class="tablewrap"><table><tr><th>Part</th><th>Answer</th><th>Notes</th></tr>
+<tr><td>C, Claim 1</td><td>NOT OK: correlation is not cause. Better: "Years with more hives also had more honey. The data do not show that hives caused it."</td><td>Weather, flowers and management also changed. (r for 1995–2025 is 0.92.)</td></tr>
+<tr><td>C, Claim 2</td><td>NOT OK: weak is not none; r only measures straight-line patterns. Better: "For 2013–2025, hives and honey show only a weak straight-line pattern (r = 0.25)."</td><td>QCR for these years is −0.23.</td></tr>
+<tr><td>C, Claim 3</td><td>NOT OK: a prediction for one province from a pattern across provinces; cause again. Better: "Provinces with more hives had more honey in 2024. We cannot say what happens to one province that adds hives."</td><td></td></tr>
+<tr><td>C, Claim 4</td><td>NOT OK: r is not a percentage of hives. Better: "When the number of hives was higher, the honey per hive was lower (r = −0.85, a strong negative pattern)."</td><td></td></tr>
+<tr><td>C, Claim 5</td><td>NOT OK: r says nothing about how good beekeepers are; 18 provinces is a small group; region is not the only difference. Better: "In the Black Sea region, hives and honey go together closely (r = 0.97, 18 provinces)."</td><td>All of Türkiye: r 0.89.</td></tr>
+<tr><td>B</td><td>Good feedback is specific and has a reason: "The y-axis has no unit" is better than "unclear".</td><td></td></tr>
+<tr><td>D, closing</td><td>A scatter plot can show that two numbers go together (direction and strength). r tells us how closely the dots are around a straight line. They cannot tell us why (cause), what would happen if we change one number, or what happens for data we did not collect.</td><td></td></tr></table></div>
+
+<h2 id="lesson6-teacher-notes">Teacher notes</h2>
+<h3>Before the lesson</h3>
+<ul><li>Walk through the route yourself: 8 posters, two rounds. Presenters stay, walkers move. In Round 2 the roles change inside each group.</li>
+<li>The peer review card uses only two criteria per poster, on purpose: this keeps feedback short and specific.</li>
+<li>The five claims are about the bee data from Lessons 2–3. Lesson 4 has two other claims (a headline and an AI-written one).</li>
+<li>For the paper plane group, a live check is possible: the group throws and visitors compare. Treat this as a short second data set. Say clearly: "This does not prove our result; it shows if it holds in a few new throws."</li></ul>
+<h3>What to listen for</h3>
+<ul><li>Honest claims: "In our data … went together", "we cannot say why".</li>
+<li>The Claim Detective questions used by students on their own, without being asked.</li>
+<li>Groups that name a real limit (small n, an unusual point, how the sample was chosen) and not only design problems.</li>
+<li>Curved patterns (pendulum, cooling water): r may be high or misleading. Ask: "Does a straight line fit the dots?" Remind students that r measures straight-line patterns only.</li>
+<li>For the closing sentence: students who move from "a pattern means one thing causes the other" to "a pattern means they go together; we need more to say why". This is the main idea of the unit.</li></ul>
+<h3>Final sentence of the unit</h3>
+<p>"A scatter plot can show us that two numbers go together. It can tell us how strongly. It cannot tell us why."</p>
+
+<h2 id="lesson6-check">Assumptions</h2>
+<ul class="small"><li>Timings assume a 80-minute lesson. Two rounds of 20 minutes, then claims and closing.</li>
+<li>The class is about 24 students in 8 groups of 3. If the real number differs, change the route.</li>
+<li>The room needs wall or desk space for 8 posters, or two rooms.</li>
+</ul>
+</section>
+<section class="page" id="pg-homeworks" data-page="homeworks" hidden>
+<p class="eyebrow">Homeworks · Poster project</p>
+<h1>Homeworks</h1>
+<p class="lead">Five homeworks, all done at home. Homework 1 comes before Lesson 1. Homeworks 2 to 5 are one poster project, done in groups of three; each comes after a lesson. There are no dates here, only the order. Lesson 6 is the poster session.</p>
+
+
+<h2 id="homeworks-overview">Order of the homeworks</h2>
+<div class="tablewrap"><table><tr><th>Homework</th><th>What you do</th><th>Comes after</th></tr>
+<tr><td>Homework 1</td><td>Measure yourself (height, arm span, hand length, birth month) and send the numbers in the class form.</td><td>Before Lesson 1</td></tr>
+<tr><td>Homework 2</td><td>Choose a topic. Write a research question that uses measurements. Check it with the rubric.</td><td>Lesson 3</td></tr>
+<tr><td>Homework 3</td><td>Write the 7-step data collection plan. Collect the data. Prepare the data.</td><td>Lesson 4</td></tr>
+<tr><td>Homework 4</td><td>Enter the data in the Lab (My data). Analyse (graph, mean lines, quadrant counts, QCR, r). Interpret and write the finding card.</td><td>Lesson 5</td></tr>
+<tr><td>Homework 5</td><td>Make the poster (PowerPoint, one slide, A3 landscape) with the template.</td><td>Homework 4</td></tr>
+<tr><td>Lesson 6</td><td>Poster session: gallery walk, peer review.</td><td>All homeworks</td></tr></table></div>
+<h3>Rules for the whole project</h3>
+<ul><li>Groups of three. Each group collects its own data. More than one group can choose the same topic.</li>
+<li>No personal or private data: no weight, sleep, grades, pocket money, family information or home location. Use anonymous codes.</li>
+<li>Your question uses <b>measurements</b>: two numbers for each case (for example, wing length and flight distance).</li>
+<li>If you use an AI tool, write what you asked and what you checked yourself (see the AI Use page).</li>
+<li>Everything you need for Homeworks 2–4 is taught in Lessons 1–5. Lesson 6 teaches nothing new.</li></ul>
+<h3>Example topics</h3>
+<ul><li><b>Paper plane:</b> wing length and flight distance (you can test planes live at the poster session).</li>
+<li><b>Pendulum:</b> string length and swing time (done in the physics lab before).</li>
+<li><b>Cooling hot water:</b> time and temperature (not a straight line: look at this carefully).</li></ul>
+<p class="small">Groups can suggest another topic. The teacher checks it against the rubric and the safety rules. </p>
+
+<h2 id="homeworks-hw1">Homework 1: Measure yourself</h2>
+<p class="small">Give this to students before Lesson 1. Students send the numbers in the class Google Form. Names are not collected.</p>
+<p><b>Your mission:</b> Measure three things about your body and tell us your birth month. We will use the numbers from the whole class in our first lesson. Your dot on the graph will only show your <b>secret code</b>.</p>
+<p><b>What you need:</b> a measuring tape or a long ruler, a flat book, a wall, and a helper (a family member or friend).</p>
+<h3>Rules for all measurements</h3>
+<ul><li>Use centimeters (cm).</li><li>Round to the nearest 0.5 cm (for example 164.5, not 164.37).</li><li>Measure two times. If the numbers are different, write the average.</li><li>Take your shoes off.</li></ul>
+<h3>1. Height</h3>
+<p>Stand straight with your back and heels against a wall. Look forward. Your helper puts a flat book on top of your head, touching the wall, and makes a small mark. Measure from the floor to the mark.</p>
+<h3>2. Arm span</h3>
+<p>Stand with your back against the wall. Stretch both arms out to the sides, straight, at shoulder height. Your helper measures from the tip of the middle finger on your left hand to the tip of the middle finger on your right hand.</p>
+<h3>3. Hand length</h3>
+<p>Use your <b>right hand</b> for everyone. Put your hand flat on a table, palm up, fingers straight. Find the line on your wrist where your hand begins (the wrist crease). Measure from this line to the tip of your middle finger.</p>
+<h3>4. Birth month</h3>
+<p>Write a number from 1 to 12 (January = 1, December = 12).</p>
+<p><b>Check your numbers.</b> Most students in our class will have height and arm span between about 140 and 200 cm, and hand length between about 14 and 23 cm. If your number is far outside this, measure again.</p>
+<p><b>Send your answers</b> in the class form. Use your <b>secret code</b> from your teacher. Do not write your name.</p>
+<h3>Submission card</h3>
+<p class="small">Students fill in this card first, then type the five answers in the form. Keep the card as a backup.</p>
+<div class="ws">
+<p>My secret code: ________ &nbsp; Date: ________</p>
+<div class="tablewrap"><table><tr><th>What I measured</th><th>First time</th><th>Second time</th><th>My answer (average)</th></tr>
+<tr><td>Height (cm)</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Arm span (cm)</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Hand length, right hand (cm)</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Birth month (1–12)</td><td colspan="3">&nbsp;</td></tr></table></div>
+<p>Who helped me measure: ______________________</p>
+<p>One thing that was hard to measure: ______________________________________</p>
+<p>My guess: Will taller students also have a longer arm span? &nbsp; <b>yes &nbsp; no &nbsp; not sure</b></p>
+</div>
+<h3>The form (for the teacher to set up)</h3>
+<div class="tablewrap"><table><tr><th>Question</th><th>Type</th><th>Suggested check</th></tr>
+<tr><td>Student code</td><td>Short answer (number)</td><td>The secret code from the teacher</td></tr>
+<tr><td>Height (cm)</td><td>Short answer, number</td><td>Number between 140 and 210</td></tr>
+<tr><td>Arm span (cm)</td><td>Short answer, number</td><td>Number between 140 and 215</td></tr>
+<tr><td>Hand length, right hand (cm)</td><td>Short answer, number</td><td>Number between 13 and 25</td></tr>
+<tr><td>Birth month (1-12)</td><td>Short answer, number</td><td>Whole number between 1 and 12</td></tr></table></div>
+<p class="small">The suggested checks are only suggestions. Do not collect names or e-mail addresses. At the end of the day: in the form, open the Responses tab, link to Google Sheets, then File, Download, Comma-separated values (.csv). To make the secret codes, you can type =RANDBETWEEN(100;999) in 25 cells of a Google Sheet, copy them, paste as values only, and check that no number appears twice (the separator may be a comma or a semicolon in your sheet). The columns are: Student code, Height (cm), Arm span (cm), Hand length (cm), Birth month (1-12). The lab can read the file even if the headings are different: you choose the columns on screen.</p>
+<h3>Possible student work: Homework 1</h3>
+<p class="small">These are invented examples to show what the teacher may receive. They are not real students.</p>
+<div class="sample"><p class="who">Possible work A: complete</p>
+<p class="hand">My secret code: 417</p>
+<div class="tablewrap"><table><tr><th>What I measured</th><th>First</th><th>Second</th><th>Answer</th></tr>
+<tr><td>Height (cm)</td><td class="hand">163.5</td><td class="hand">164</td><td class="hand">163.5</td></tr>
+<tr><td>Arm span (cm)</td><td class="hand">165</td><td class="hand">165</td><td class="hand">165</td></tr>
+<tr><td>Hand length (cm)</td><td class="hand">17.5</td><td class="hand">18</td><td class="hand">17.5</td></tr>
+<tr><td>Birth month</td><td colspan="3" class="hand">9</td></tr></table></div>
+<p class="hand">Hard to measure: the arm span, because my arm kept going down.<br>My guess: yes, taller students have a longer arm span.</p>
+<div class="fb"><b>Teacher response:</b> All numbers are in cm and inside the expected ranges. The note about the arm going down is useful: it tells us that measurement error exists. Use it in Part D.</div></div>
+<div class="sample"><p class="who">Possible work B: needs a follow-up</p>
+<p class="hand">My secret code: 208</p>
+<div class="tablewrap"><table><tr><th>What I measured</th><th>First</th><th>Second</th><th>Answer</th></tr>
+<tr><td>Height</td><td class="hand">1.68</td><td></td><td class="hand">1.68</td></tr>
+<tr><td>Arm span</td><td class="hand">172</td><td></td><td class="hand">172</td></tr>
+<tr><td>Hand length</td><td class="hand">24</td><td></td><td class="hand">24</td></tr>
+<tr><td>Birth month</td><td colspan="3" class="hand">March</td></tr></table></div>
+<p class="hand">Hard to measure: nothing. My guess: not sure.</p>
+<div class="fb"><b>Teacher response:</b> Four problems: (1) height is in meters, not cm (the form would refuse it if you set the check from 140 to 210); (2) only one measurement was taken; (3) a hand length of 24 cm is outside the expected range, so the student may have measured differently (for example to the elbow); (4) the birth month should be a number. Ask the student to correct these before the class data is used. Do not change the numbers yourself.</div></div>
+<p class="small">What this shows the teacher: the most common problems will be units, single measurements and hand length. Collect the form answers a day early and check the ranges.</p>
+
+<h2 id="homeworks-hw2">Homework 2: Question and rubric</h2>
+<p class="small">Comes after Lesson 3. At home, with your group.</p>
+<div class="ws">
+<p>Group names: ______________________ &nbsp; Topic: ______________________</p>
+<ol><li>The situation: what is happening, and who or what do we measure? ______________________________</li>
+<li>Our two numbers (variables) and their units: ______________________________</li>
+<li>Our research question: ______________________________</li>
+<li>Check your question with the rubric below. Write <b>yes / not yet</b> for each line. If "not yet", write a better question.</li></ol>
+<h3>Rubric: Is our research question good? (8 criteria)</h3>
+<div class="tablewrap"><table><tr><th>#</th><th>Criterion</th><th>Yes / not yet</th></tr>
+<tr><td>1</td><td>The aim is clear.</td><td>&nbsp;</td></tr>
+<tr><td>2</td><td>The question is worth researching.</td><td>&nbsp;</td></tr>
+<tr><td>3</td><td>The group we study (population) is clear.</td><td>&nbsp;</td></tr>
+<tr><td>4</td><td>The variables are clear.</td><td>&nbsp;</td></tr>
+<tr><td>5</td><td>It can be answered by collecting data.</td><td>&nbsp;</td></tr>
+<tr><td>6</td><td>The data can show variation (the numbers are not all the same).</td><td>&nbsp;</td></tr>
+<tr><td>7</td><td>The group we focus on makes the research possible.</td><td>&nbsp;</td></tr>
+<tr><td>8</td><td>It is suitable for collecting numerical (quantitative) data.</td><td>&nbsp;</td></tr></table></div>
+<p class="small">Source: MEB Grade 11 statistics book, Theme 1, printed p. 22 (worked example p. 23). We use the same eight criteria in Lessons 2 and 3 with the bee question.</p>
+</div>
+<h3>Safety checklist (teacher and students)</h3>
+<ul><li>No personal or sensitive information.</li><li>Measuring is safe (for example, hot water: ask the teacher; use warm, not boiling water, and an adult nearby).</li><li>You can collect at least 15 pairs of numbers.</li></ul>
+
+<h3>Possible student work: question draft (from Lesson 3, Part F)</h3>
+<p class="small">Invented examples written by Claude, not real student work. The earlier examples about sleep and phone time were removed because the poster rules say no personal data.</p>
+<div class="sample"><p class="who">Possible work A: ready</p>
+<p class="hand">Topic: paper plane. Measurements: wing length (cm) and flight distance (m). Question: Do paper planes with longer wings fly farther? I checked criteria 1 (clear aim), 4 (variables clear) and 8 (numbers).</p>
+<div class="fb"><b>Teacher response:</b> Good. Ask: how will you make the planes the same in other ways (paper, fold, throw)? Which criterion are you not sure about?</div></div>
+<div class="sample"><p class="who">Possible work B: needs work</p>
+<p class="hand">Topic: air pollution. Question: Is the air good in Türkiye? Checked: 1, 5, 8.</p>
+<div class="fb"><b>Teacher response:</b> The question has no two named measurements. Ask: which two numbers? For example, a pollution measure and another number for the same city. Criteria 1, 4 and 8 are not met yet.</div></div>
+
+<h2 id="homeworks-hw3">Homework 3: Data collection plan and data</h2>
+<p class="small">Comes after Lesson 4. At home, with your group.</p>
+<div class="ws">
+<h3>The 7-step data collection plan</h3>
+<div class="tablewrap"><table><tr><th>Step</th><th>Our answer</th></tr>
+<tr><td>1. Tool: what will we use to collect the data (ruler, timer, thermometer, a table, a report)?</td><td>&nbsp;</td></tr>
+<tr><td>2. Population and sample: whom or what do we study? How many?</td><td>&nbsp;</td></tr>
+<tr><td>3. Randomness: how do we choose the cases so the choice is fair?</td><td>&nbsp;</td></tr>
+<tr><td>4. Variables: names and units.</td><td>&nbsp;</td></tr>
+<tr><td>5. Where, when, how and by whom is the data collected?</td><td>&nbsp;</td></tr>
+<tr><td>6. How do we record the data?</td><td>&nbsp;</td></tr>
+<tr><td>7. Privacy, objectivity and honesty: what do we do?</td><td>&nbsp;</td></tr></table></div>
+<p class="small">Source: MEB Grade 11 statistics book, printed pp. 27–28.</p>
+<h3>Data table and data diary</h3>
+<ul><li>One row = one case. Write the unit in the column title, not in the cells. Do not write 0 for a missing value. Do not delete rows quietly. Write what you did in the data diary (same as Lesson 1 and Lesson 5).</li>
+<li>At least 15 rows. Save as a CSV, or as a table you can copy and paste into the Lab (My data).</li></ul>
+<div class="tablewrap"><table><tr><th>What I found</th><th>What we did</th><th>Why</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+</div>
+
+<h2 id="homeworks-hw4">Homework 4: Analyse and interpret</h2>
+<p class="small">Comes after Lesson 5. At home, with your group.</p>
+<div class="ws">
+<h3>Step 1: Enter the data in the Lab</h3>
+<p>Open the <a href="#lab">Statistics Lab</a> and choose the part <b>My data</b>. Paste your table (first row = column names, units in the names) or upload your CSV. Choose x and y. The Lab draws the scatter plot with the mean lines and shows Q1–Q4, QCR and r. Click a point to take it out and click again to put it back. Write each point you take out in your data diary.</p>
+<h3>Step 2: Analyse</h3>
+<ul><li>Draw the scatter plot. Put the variable that you think explains on the x-axis.</li>
+<li>Show the mean lines. Count Q1–Q4. Calculate QCR. Read r from the software.</li>
+<li>Is there an unusual point? Do not delete it. Check it. What happens to r and QCR without it? Write it down.</li>
+<li>Does the pattern look like a straight line? (r measures straight-line patterns only.)</li></ul>
+<h3>Step 3: Interpret: finding card</h3>
+<p>What did we find (direction, strength, with words and numbers)? ______________________________<br>How sure are we? (n, data problems, unusual points) ______________________________<br>What can we <b>not</b> say? (cause, other groups, other places) ______________________________<br>Is there a third variable or another story? ______________________________</p>
+</div>
+
+<h2 id="homeworks-hw5">Homework 5: Poster</h2>
+<p class="small">Comes after Homework 4. One PowerPoint slide (A3 landscape). We also print it on A3. The same file is used for both.</p>
+<div class="ws">
+<h3>What the poster must contain</h3>
+<div class="tablewrap"><table><tr><th>Column</th><th>What goes in it</th></tr>
+<tr><td>1. Question and plan</td><td>Title = the research question. Mini-checklist of the 8 criteria. Data card (variables, units, n, source). Short 7-step summary. Safety statement (no personal data, anonymous codes).</td></tr>
+<tr><td>2. Data and graph</td><td>Scatter plot with mean lines. Q1–Q4 counts, QCR, r (from software). Note about any unusual point. Data diary in two lines.</td></tr>
+<tr><td>3. Meaning</td><td>Direction and strength in words, with context. "What we cannot say". Next question. Sources. AI use note.</td></tr></table></div>
+<p class="small"><b>Layout of the A3 template:</b> one big graph on the left with the Q1–Q4 counts, QCR and r under it; the words on the right (question, what we found, data diary, how sure, what we cannot say, next question, sources and AI use); data card and 7-step plan at the bottom left. The three columns above say what must be included; the template has the same content in this layout. See the model posters in the Model example tab.</p>
+<h3>Poster checklist (self-check before Lesson 6)</h3>
+<ul><li>The question can be read in 10 seconds.</li><li>The graph has labelled axes and units.</li><li>Every claim uses "tends to", not "causes".</li><li>I can say which sentence goes beyond the data.</li><li>Sources and AI use are written.</li></ul>
+</div>
+
+<h2 id="homeworks-rubric">Poster rubric</h2>
+<div class="tablewrap"><table><tr><th>Area</th><th>Level 3 (strong)</th><th>Level 2</th><th>Level 1</th></tr>
+<tr><td>Research question (MAT.11.1.1 a, b)</td><td>Meets all 8 criteria.</td><td>Meets most; one is unclear.</td><td>Unclear or not about two numbers.</td></tr>
+<tr><td>Data plan and preparation (c, ç)</td><td>All 7 steps, data diary, no quiet deletions.</td><td>Some steps missing.</td><td>No plan or diary.</td></tr>
+<tr><td>Tools and analysis (d, e)</td><td>Plot, mean lines, QCR and r are correct and fit the question.</td><td>One part is wrong or missing.</td><td>Analysis is not correct.</td></tr>
+<tr><td>Interpretation and evaluation (f, g)</td><td>Direction, strength, limits, "cannot say", unusual points handled.</td><td>Interpretation is correct but limits are thin.</td><td>Causal claim or no interpretation.</td></tr>
+<tr><td>Discussing others' work (MAT.11.1.2)</td><td>Gives useful, kind feedback with a reason in the gallery walk.</td><td>Feedback is general.</td><td>No feedback.</td></tr></table></div>
+<p class="small">The skills codes follow MEB TYMM, Mathematics grade 11, Theme 1.</p>
+
+<h2 id="homeworks-examples">Model example</h2>
+<div class="note"><b>Prepared with AI help. This is not real student work. The numbers are invented for the example (nobody threw these planes).</b> It shows what a finished project can look like, in short form. Your own project should use your own data.</div>
+<h3>Model posters (A3 landscape)</h3>
+<p class="small">Prepared with AI help. Not real student work. The numbers are invented. Open an image to see it larger.</p>
+<div class="posters">
+<figure><a href="img/poster-2.jpg" target="_blank"><img src="img/poster-2.jpg" alt="Model poster: Do paper planes with longer wings fly farther?"></a><figcaption>Paper plane: a positive, fairly straight pattern, with one unusual point.</figcaption></figure>
+<figure><a href="img/poster-3.jpg" target="_blank"><img src="img/poster-3.jpg" alt="Model poster: Do pendulums with longer strings swing more slowly?"></a><figcaption>Pendulum: a very strong pattern, but the dots bend.</figcaption></figure>
+<figure><a href="img/poster-4.jpg" target="_blank"><img src="img/poster-4.jpg" alt="Model poster: Does warm water get colder the longer it stands?"></a><figcaption>Cooling water: a strong negative pattern, but a curve.</figcaption></figure>
+<figure><a href="img/poster-1.jpg" target="_blank"><img src="img/poster-1.jpg" alt="Blank poster template"></a><figcaption>The blank template (big graph on the left, words on the right).</figcaption></figure>
+</div>
+<h3>Homework 2: Question and rubric (model)</h3>
+<p><b>Topic:</b> paper plane. <b>Situation:</b> we make paper planes with the same kind of paper and fold, but with different wing lengths, and throw them indoors. <b>Our two numbers:</b> wing length (cm) and flight distance (m). <b>Question:</b> Do paper planes with longer wings fly farther when they are folded the same way and thrown in the same way?</p>
+<div class="tablewrap"><table><tr><th>#</th><th>Criterion</th><th>Yes / not yet and why</th></tr>
+<tr><td>1</td><td>Aim clear</td><td>Yes: we want to know if wing length goes with distance.</td></tr>
+<tr><td>2</td><td>Worth researching</td><td>Yes: it connects to flight in physics class.</td></tr>
+<tr><td>3</td><td>Group clear</td><td>Yes: paper planes made by our group.</td></tr>
+<tr><td>4</td><td>Variables clear</td><td>Yes: wing length (cm), distance (m).</td></tr>
+<tr><td>5</td><td>Can be answered with data</td><td>Yes: we can measure both.</td></tr>
+<tr><td>6</td><td>Shows variation</td><td>Yes: we make 16 different wing lengths.</td></tr>
+<tr><td>7</td><td>Group makes research possible</td><td>Yes: we can make 16 planes in one lesson.</td></tr>
+<tr><td>8</td><td>Numerical data</td><td>Yes.</td></tr></table></div>
+<h3>Homework 3: Data plan and data (model)</h3>
+<div class="tablewrap"><table><tr><th>Step</th><th>Our answer</th></tr>
+<tr><td>1. Tool</td><td>A ruler for the wing length, a tape measure for the distance.</td></tr>
+<tr><td>2. Population, sample</td><td>Paper planes of our design. 16 planes.</td></tr>
+<tr><td>3. Randomness</td><td>We cut the wing lengths in a mixed order (we draw a plane number from a bag), so the order of throws does not follow the wing length.</td></tr>
+<tr><td>4. Variables</td><td>Wing length (cm); flight distance (m).</td></tr>
+<tr><td>5. Where, when, how, who</td><td>School corridor, one lesson. The same student throws all planes, with the same force, three practice throws first. Two others measure.</td></tr>
+<tr><td>6. Recording</td><td>A table: one row per plane, unit in the column title.</td></tr>
+<tr><td>7. Privacy, honesty</td><td>No personal data. We write down every throw, including a plane that hit the wall.</td></tr></table></div>
+<p>Data (invented):</p>
+<div class="tablewrap"><table><tr><th>Plane</th><th>Wing length (cm)</th><th>Flight distance (m)</th></tr><tr><td>1</td><td>17.0</td><td>9.5</td></tr><tr><td>2</td><td>20.2</td><td>10.0</td></tr><tr><td>3</td><td>15.3</td><td>7.5</td></tr><tr><td>4</td><td>9.1</td><td>6.9</td></tr><tr><td>5</td><td>17.3</td><td>10.3</td></tr><tr><td>6</td><td>9.7</td><td>6.6</td></tr><tr><td>7</td><td>19.0</td><td>12.8</td></tr><tr><td>8</td><td>16.0</td><td>9.4</td></tr><tr><td>9</td><td>8.1</td><td>6.9</td></tr><tr><td>10</td><td>11.6</td><td>8.1</td></tr><tr><td>11</td><td>13.8</td><td>9.8</td></tr><tr><td>12</td><td>12.6</td><td>9.7</td></tr><tr><td>13</td><td>18.3</td><td>10.6</td></tr><tr><td>14</td><td>12.2</td><td>8.0</td></tr><tr><td>15</td><td>9.9</td><td>7.2</td></tr><tr><td>16</td><td>14.5</td><td>6.4</td></tr></table></div>
+<p><b>Data diary (model):</b> Plane 16 (wing 14.5 cm) flew only 6.4 m because it hit the wall. We kept it in the data and marked it. We do not know if the next throw would be the same. We did not throw it again.</p>
+<h3>Homework 4: Analysis and finding card (model)</h3>
+<ul><li>Scatter plot: wing length on the x-axis, distance on the y-axis. Mean lines at 14.0 cm and 8.7 m.</li>
+<li>Quadrant counts: Q1 6, Q2 2, Q3 6, Q4 2; n = 16. QCR = (6 + 6 − 2 − 2) ÷ 16 = 0.5. r from software = 0.77.</li>
+<li>Unusual point: plane 16 (hit the wall). Without it (n = 15): QCR = 0.6, r = 0.84. The pattern stays positive. The point is in the data diary, not deleted.</li>
+<li>Does the pattern look like a straight line? Mostly yes in this range of wing lengths (8–20 cm).</li></ul>
+<p><b>Finding card.</b><br><b>What we found:</b> Planes with longer wings tended to fly farther: a fairly strong positive pattern (r = 0.77, QCR = 0.5).<br><b>How sure we are:</b> Not very: only 16 planes, one throw each, one thrower, and one plane hit the wall.<br><b>What we cannot say:</b> That longer wings cause longer flights (fold, weight and throw also change), or that this holds for other kinds of paper planes or for wings longer than 20 cm.</p>
+<h3>Homework 5: Poster (model outline, three columns)</h3>
+<div class="tablewrap"><table><tr><th>Column</th><th>What our poster says</th></tr>
+<tr><td>1. Question and plan</td><td>Title: "Do paper planes with longer wings fly farther?" (a question, not a claim about cause). The 8 criteria are ticked. Data card: 16 planes, wing length (cm), distance (m), our corridor. 7-step plan in four lines. Safety: no personal data.</td></tr>
+<tr><td>2. Data and graph</td><td>Scatter plot with mean lines and the four counts. QCR 0.5, r 0.77. A note about plane 16. Data diary in two lines.</td></tr>
+<tr><td>3. Meaning</td><td>"In our 16 planes, longer wings tended to go with longer flights." What we cannot say. Next question: does the fold change the result? Sources and AI use note (we used an AI tool to check our poster text and checked it ourselves).</td></tr></table></div>
+
+
+<h2 id="homeworks-samples">More student work</h2>
+<p class="small">Possible answers from the lessons. They are invented examples, not real students.</p>
+<h3>Lesson 4 worksheet</h3>
+<p><b>Part B.</b> "QCR 0.74, r 0.80. As chocolate goes up, Nobel goes up. Positive and strong. Countries with more chocolate have more Nobel."</p>
+<p><b>Part C.</b> "Sweden. Because it has many Nobel prizes but not so much chocolate. I think r will go up, QCR will go up." (The QCR guess is wrong: use it.)</p>
+<p><b>Part D.</b> "Rich countries. Because rich countries have both chocolate and research. No, the graph shows only together, not why."</p>
+<p class="small">These are examples written by Claude, not real student work.</p>
+<h3>Lesson 5 worksheet</h3>
+<p><b>Part B.</b> "2 rows have no numbers. I left them out. 9 rows have no sex. I kept them because we do not use sex."</p>
+<p><b>Part D.</b> "At first I thought deeper. All penguins: r is negative. But in each colour it goes up. The penguins from the three species are in different places."</p>
+<p class="small">Examples written by Claude, not real student work.</p>
+<h3>Lesson 6: peer review cards</h3>
+<p class="small">Invented examples written by Claude, not real student work.</p>
+<div class="sample"><p class="who">Possible peer review card A: good</p>
+<p class="hand">Criteria 4 (variables clear): yes, the units are on the axes. Criterion 7: not yet, we do not know how you chose the planes. Beyond the data: "Longer wings are better for flying." You only tested 12 planes. Good: the graph is big and easy to read. Question: did you throw all planes the same way?</p>
+<div class="fb"><b>Teacher response:</b> Specific, kind and has a reason. This is the level we want.</div></div>
+<div class="sample"><p class="who">Possible peer review card B: needs work</p>
+<p class="hand">Criteria 1: yes. Criteria 2: yes. Beyond the data: I could not find. Good: nice colours. Question: none.</p>
+<div class="fb"><b>Teacher response:</b> Ask: which sentence says why? Where could you check the sample? Ask for one more specific thing and a real question.</div></div>
+
+<h2 id="homeworks-check">Assumptions</h2>
+<ul class="small"><li>Dates are set by the teacher.</li>
+<li>The model example uses numbers worked out in code.</li>
+<li>Homeworks 2–4 use only what Lessons 1–5 teach.</li>
+<li>r measures straight-line patterns only. The pendulum and cooling water posters show curved patterns on purpose, and Homework 4 asks students to check this.</li></ul>
+</section>
+<section class="page lab" id="pg-lab" data-page="lab" hidden>
+<p class="eyebrow">Statistics Lab</p>
+<h1>Statistics Lab</h1>
+<p class="lead">One tool for the lessons and for your own project. Choose the part: our class (Lesson 1), years (Lesson 2), provinces (Lesson 3), chocolate and Nobel prizes (Lesson 4), guessing r and penguins (Lesson 5), or My data (Homework 4). The mean lines, the quadrant counts and the numbers change as you work.</p>
+<div class="tabs" role="tablist"><button role="tab" id="t-class" aria-selected="true" aria-controls="p-class"><small>Lesson 1</small>Our class</button><button role="tab" id="t-years" aria-selected="false" aria-controls="p-years"><small>Lesson 2</small>Years</button><button role="tab" id="t-prov" aria-selected="false" aria-controls="p-prov"><small>Lesson 3</small>Provinces</button><button role="tab" id="t-choc" aria-selected="false" aria-controls="p-choc"><small>Lesson 4</small>Chocolate &amp; Nobel</button><button role="tab" id="t-guess" aria-selected="false" aria-controls="p-guess"><small>Lesson 5</small>Guess r</button><button role="tab" id="t-peng" aria-selected="false" aria-controls="p-peng"><small>Lesson 5</small>Penguins</button><button role="tab" id="t-mine" aria-selected="false" aria-controls="p-mine"><small>Homework 4</small>My data</button></div>
+
+<section class="panel" id="p-class" role="tabpanel" aria-labelledby="t-class">
+<div class="inclass"><b>Lesson 1: Our Own Data.</b> Upload the class CSV from the Google Form. Students find their own dot with their secret code. Numbers stay hidden: Lesson 1 is about looking at patterns. <a href="#lesson1">Open Lesson 1</a></div>
+<div class="ctl2"><label class="btn2 filebtn">Upload CSV<input type="file" id="f-csv" accept=".csv,.txt,text/csv,text/plain" hidden></label><button class="btn2" id="b-sample">Use sample data (28 students, invented, with three unusual values)</button><button class="btn2" id="b-clear">Clear</button></div>
+<p class="small" id="m-class">The file is read in your browser. It is not sent anywhere.</p>
+<div class="ctl2" id="class-setup" hidden><label>Code column <select id="sel-code"></select></label><label>View <select id="sel-view"><option value="s">Scatter plot (two variables)</option><option value="d">Dot plot (one variable)</option></select></label><label>x-axis <select id="sel-x"></select></label><label id="l-y">y-axis <select id="sel-y"></select></label></div>
+<div class="plot"><svg id="svg-class" viewBox="0 0 760 420" role="img" aria-label="Scatter plot of the class data"></svg></div>
+<p class="emptynote" id="e-class">No data yet. Upload the class CSV, or press "Use sample data" to practise.</p>
+<div class="ctl2"><label><input type="checkbox" id="c-mean" checked> Show mean lines</label><label><input type="checkbox" id="c-codes"> Show codes next to dots</label><label>My code: <input id="i-code" size="5" maxlength="6" inputmode="numeric" autocomplete="off"></label><label><input type="checkbox" id="c-teach"> Teacher view: show quadrant counts, QCR and r</label></div>
+<p class="sub" id="sub-class"></p><div class="stats" id="st-class"></div>
+</section>
+
+<section class="panel" id="p-years" role="tabpanel" aria-labelledby="t-years" hidden>
+<div class="inclass"><b>Lesson 2: Counting in Quadrants.</b> Tick "Hide the numbers", count the quadrants first, then show the numbers. Use the buttons to try the windows from the lesson. <a href="#lesson2">Open Lesson 2</a></div>
+<div class="ctl2 pre"><span>Years:</span><button class="btn2" data-a="1995" data-b="2025">1995–2025</button><button class="btn2" data-a="1995" data-b="2012">1995–2012</button><button class="btn2" data-a="2010" data-b="2025">2010–2025</button><button class="btn2" data-a="2013" data-b="2025">2013–2025</button></div>
+<p class="how">Each point is one year. Use the two sliders to choose which years to look at. Years outside your choice are shown as empty circles.</p>
+<div class="plot"><svg id="svg-years" viewBox="0 0 760 420" role="img" aria-label="Scatter plot of number of hives and honey production by year"></svg></div>
+<div class="ctl"><div><label for="s-start" id="l-start">Start year</label><input type="range" id="s-start" min="1993" max="2023" step="1" value="1995"></div>
+<div><label for="s-end" id="l-end">End year</label><input type="range" id="s-end" min="1995" max="2025" step="1" value="2025"></div></div>
+<div class="ctl2"><label>Compare hives with: <select id="s-y"><option value="h">Honey production</option><option value="p">Honey per hive</option></select></label><label><input type="checkbox" id="c-hide"> Hide the numbers (count first)</label><label><input type="checkbox" id="c-years"> Show the year next to each point</label></div>
+<div class="stats" id="st-years"></div><p class="sub" id="sub-years"></p>
+</section>
+
+<section class="panel" id="p-prov" role="tabpanel" aria-labelledby="t-prov" hidden>
+<div class="inclass"><b>Lesson 3: Provinces and Outliers.</b> Predict first, then remove a province and watch QCR and r. Use "Show only" to compare one region with all of Türkiye. <a href="#lesson3">Open Lesson 3</a></div>
+<p class="how">Each point is one province in 2024. Click a point, or use the list below, to remove a province. Click again to put it back. Empty circles are removed provinces.</p>
+<div class="plot"><svg id="svg-prov" viewBox="0 0 760 420" role="img" aria-label="Scatter plot of number of hives and honey production by province, 2024"></svg></div>
+<div class="ctl2"><label>Show only: <select id="s-reg"><option value="">All of Türkiye</option></select></label><button class="btn2" id="b-restore">Restore all provinces</button><label><input type="checkbox" id="c-pzoom"> Zoom to the provinces shown</label></div>
+<div class="ctl2"><label>Show only these provinces (type names, separated by commas): <input type="text" id="i-psub" size="46" placeholder="for example: Konya, Ankara, Tokat"></label><button class="btn2" id="b-psub">Show only these</button><button class="btn2" id="b-padd">Add one more</button><span id="m-psub" class="small"></span><span id="removed" class="small"></span></div>
+<div class="stats" id="st-prov"></div><p class="sub" id="sub-prov"></p>
+<h2 style="margin-top:2rem">Provinces by region</h2>
+<p class="small">Open a region and click a province name to remove it or put it back. Point to a name to find its point on the plot.</p>
+<div class="regs" id="regs"></div>
+</section>
+
+<section class="panel" id="p-guess" role="tabpanel" aria-labelledby="t-guess" hidden>
+<div class="pgbanner pgb" aria-hidden="true"><svg viewBox="0 0 760 92" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="skyb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE3F5"/><stop offset="1" stop-color="#F3F8FC"/></linearGradient><g id="pnb"><ellipse cx="0" cy="-26" rx="15" ry="24" fill="#46587C"/><ellipse cx="0" cy="-21" rx="9.5" ry="16" fill="#fff"/><circle cx="-5" cy="-40" r="2.3" fill="#1A1D46"/><circle cx="5" cy="-40" r="2.3" fill="#1A1D46"/><circle cx="-4.4" cy="-40.8" r=".7" fill="#fff"/><circle cx="5.6" cy="-40.8" r=".7" fill="#fff"/><path d="M-3.5 -36 L0 -31 L3.5 -36Z" fill="#F4A58A"/><ellipse cx="-9.5" cy="-35" rx="3.4" ry="2.1" fill="#F7B9C2"/><ellipse cx="9.5" cy="-35" rx="3.4" ry="2.1" fill="#F7B9C2"/><ellipse cx="-17" cy="-24" rx="4" ry="11" fill="#3C4C6E" transform="rotate(12 -17 -24)"/><ellipse cx="17" cy="-24" rx="4" ry="11" fill="#3C4C6E" transform="rotate(-12 17 -24)"/><ellipse cx="-6" cy="1" rx="6.5" ry="2.8" fill="#F4A58A"/><ellipse cx="6" cy="1" rx="6.5" ry="2.8" fill="#F4A58A"/></g>
+<g id="scb"><path d="M-13 -29 Q0 -23 13 -29 L13 -24 Q0 -18 -13 -24Z" fill="#F28CA0"/><rect x="8" y="-26" width="6" height="13" rx="2.5" fill="#F28CA0"/></g></defs><rect width="760" height="92" fill="url(#skyb)"/><circle cx="40" cy="18" r="2.4" fill="#fff"/><circle cx="120" cy="40" r="1.8" fill="#fff"/><circle cx="210" cy="14" r="2.2" fill="#fff"/><circle cx="300" cy="34" r="1.6" fill="#fff"/><circle cx="390" cy="16" r="2.6" fill="#fff"/><circle cx="470" cy="38" r="1.8" fill="#fff"/><circle cx="520" cy="12" r="2" fill="#fff"/><circle cx="95" cy="64" r="1.6" fill="#fff"/><circle cx="255" cy="58" r="2" fill="#fff"/><circle cx="430" cy="60" r="1.6" fill="#fff"/><path d="M0 70 Q70 44 150 64 Q230 44 310 66 L310 92 L0 92Z" fill="#E3EEF8"/><path d="M380 72 Q470 40 560 66 Q640 46 760 68 L760 92 L380 92Z" fill="#E3EEF8"/><path d="M0 80 Q100 68 200 78 T400 77 T600 79 T760 72 V92 H0Z" fill="#fff"/><use href="#pnb" transform="translate(110 86) scale(.8)"/><use href="#scb" transform="translate(110 86) scale(.8)"/><use href="#pnb" transform="translate(300 88) scale(.7)"/><use href="#pnb" transform="translate(470 84) scale(1)"/><use href="#pnb" transform="translate(540 86) scale(.85)"/><use href="#scb" transform="translate(540 86) scale(.85)"/><use href="#pnb" transform="translate(630 84) scale(1)"/><use href="#scb" transform="translate(630 84) scale(1)"/><use href="#pnb" transform="translate(700 87) scale(.8)"/></svg></div>
+
+<div class="inclass"><b>Lesson 5, warm-up: Guess r.</b> Look at the graph. Move the slider to your guess for r, then check. The numbers stay hidden until you check. <a href="#lesson5">Open Lesson 5</a></div>
+<p class="how" id="g-title"></p>
+<div class="plot"><svg id="svg-guess" viewBox="0 0 760 420" role="img" aria-label="Scatter plot to guess r from"></svg></div>
+<div class="guess"><label for="g-slider">My guess for r: <b id="g-val">0.00</b></label><input type="range" id="g-slider" min="-1" max="1" step="0.05" value="0"><div class="gscale"><span>−1</span><span>0</span><span>+1</span></div>
+<div class="ctl2"><button class="btn2" id="g-check">Check my guess</button><button class="btn2" id="g-next" disabled>Next graph</button><button class="btn2" id="g-again" hidden>Start again</button></div>
+<p class="gres" id="g-res" aria-live="polite"></p></div>
+<div class="stats" id="st-guess"></div>
+</section>
+
+<section class="panel cn" id="p-choc" role="tabpanel" aria-labelledby="t-choc" hidden>
+<div class="pgbanner cgb" aria-hidden="true"><svg viewBox="0 0 760 92" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A2816"/><stop offset="1" stop-color="#26120A"/></linearGradient><linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9A5F3A"/><stop offset="1" stop-color="#5E3520"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9A8"/><stop offset="1" stop-color="#D9A431"/></linearGradient></defs><rect width="760" height="92" fill="url(#cbg)"/><path d="M60 20 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.9"/><path d="M180 58 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.6"/><path d="M260 24 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.8"/><path d="M350 60 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.5"/><path d="M430 22 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.9"/><path d="M500 56 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.6"/><path d="M120 64 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.5"/><path d="M560 30 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FFD98A" opacity="0.7"/><path d="M0 74 Q60 60 130 72 T270 70 T410 74 T560 68 T760 72 V92 H0Z" fill="#D9953F"/><path d="M0 82 Q90 72 190 82 T400 82 T600 80 T760 82 V92 H0Z" fill="#B8712A"/><rect x="150" y="-12" width="12" height="46" rx="6" fill="#FFF1DC"/><rect x="214" y="-14" width="10" height="38" rx="5" fill="#FFF1DC"/><rect x="300" y="-14" width="14" height="54" rx="7" fill="#FFF1DC"/><rect x="388" y="-14" width="10" height="42" rx="5" fill="#FFF1DC"/><rect x="470" y="-14" width="12" height="50" rx="6" fill="#FFF1DC"/><rect x="540" y="-14" width="10" height="36" rx="5" fill="#FFF1DC"/><g><rect x="590" y="14" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M590 14 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M590 14 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M624 14 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M590 44 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="596" y="20" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="596" y="20" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g><rect x="628" y="14" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M628 14 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M628 14 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M662 14 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M628 44 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="634" y="20" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="634" y="20" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g><rect x="666" y="14" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M666 14 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M666 14 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M700 14 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M666 44 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="672" y="20" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="672" y="20" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g><rect x="704" y="14" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M704 14 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M704 14 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M738 14 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M704 44 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="710" y="20" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="710" y="20" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g><rect x="590" y="48" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M590 48 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M590 48 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M624 48 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M590 78 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="596" y="54" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="596" y="54" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g><rect x="628" y="48" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M628 48 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M628 48 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M662 48 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M628 78 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="634" y="54" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="634" y="54" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g><rect x="666" y="48" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M666 48 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M666 48 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M700 48 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M666 78 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="672" y="54" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="672" y="54" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g><rect x="704" y="48" width="34" height="30" rx="3" fill="#3B1F12"/><path d="M704 48 h34 l-6 6 h-22 z" fill="#B87B50"/><path d="M704 48 v30 l6 -6 v-18 z" fill="#8F5A36"/><path d="M738 48 v30 l-6 -6 v-18 z" fill="#4A2816"/><path d="M704 78 h34 l-6 -6 h-22 z" fill="#2C160B"/><rect x="710" y="54" width="22" height="18" rx="2" fill="#7A4A2B"/><rect x="710" y="54" width="22" height="5" rx="2" fill="#fff" opacity=".18"/></g><g transform="translate(70 40)"><path d="M-12 -34 L-4 -4 L4 -4 L12 -34 Z" fill="#F28CA0"/><circle r="24" fill="url(#gd)"/><circle r="18" fill="none" stroke="#B8832A" stroke-width="2"/><path d="M0 -11 l3.2 7 7.5 .8 -5.6 5 1.7 7.4 -6.8 -3.9 -6.8 3.9 1.7 -7.4 -5.6 -5 7.5 -.8z" fill="#B8832A"/></g></svg></div>
+
+<div class="inclass"><b>Lesson 4: Chocolate and Nobel Prizes.</b> Count the dots in each quadrant first, then show the numbers. Remove Sweden and watch QCR and r. Change the x-axis to internet users. <a href="#lesson4">Open Lesson 4</a></div>
+<p class="how">Each dot is one country (23 countries). Point to a dot to see the country. Click a dot to remove it. Empty circles are removed countries. Sweden has a gold ring.</p>
+<div class="plot plot2"><svg id="svg-choc" viewBox="0 0 760 420" role="img" aria-label="Scatter plot of Nobel prizes per 10 million people against chocolate eaten per person, 23 countries"></svg></div>
+<div class="ctl2"><label>x-axis: <select id="s-cx"><option value="c">Chocolate eaten</option><option value="i">Internet users</option></select></label><button class="btn2 pink" id="b-sw">Remove Sweden</button><button class="btn2" id="b-cput">Put all back</button><label><input type="checkbox" id="c-chide"> Hide the numbers (count first)</label><label><input type="checkbox" id="c-clab" checked> Show country names</label></div>
+<div class="stats" id="st-choc"></div><p class="sub" id="sub-choc"></p>
+<p class="small">Data: 23 countries from a textbook data set (Triola, 2018, via the R package kustats), based on Messerli (2012), NEJM 367(16). Messerli's own paper found r = 0.791; this data set gives a slightly different number. A scatter plot can show that two numbers go together. It cannot show why.</p>
+</section>
+
+<section class="panel pg" id="p-peng" role="tabpanel" aria-labelledby="t-peng" hidden>
+<div class="pgbanner pgb" aria-hidden="true"><svg viewBox="0 0 760 92" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="skya" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE3F5"/><stop offset="1" stop-color="#F3F8FC"/></linearGradient><g id="pna"><ellipse cx="0" cy="-26" rx="15" ry="24" fill="#46587C"/><ellipse cx="0" cy="-21" rx="9.5" ry="16" fill="#fff"/><circle cx="-5" cy="-40" r="2.3" fill="#1A1D46"/><circle cx="5" cy="-40" r="2.3" fill="#1A1D46"/><circle cx="-4.4" cy="-40.8" r=".7" fill="#fff"/><circle cx="5.6" cy="-40.8" r=".7" fill="#fff"/><path d="M-3.5 -36 L0 -31 L3.5 -36Z" fill="#F4A58A"/><ellipse cx="-9.5" cy="-35" rx="3.4" ry="2.1" fill="#F7B9C2"/><ellipse cx="9.5" cy="-35" rx="3.4" ry="2.1" fill="#F7B9C2"/><ellipse cx="-17" cy="-24" rx="4" ry="11" fill="#3C4C6E" transform="rotate(12 -17 -24)"/><ellipse cx="17" cy="-24" rx="4" ry="11" fill="#3C4C6E" transform="rotate(-12 17 -24)"/><ellipse cx="-6" cy="1" rx="6.5" ry="2.8" fill="#F4A58A"/><ellipse cx="6" cy="1" rx="6.5" ry="2.8" fill="#F4A58A"/></g>
+<g id="sca"><path d="M-13 -29 Q0 -23 13 -29 L13 -24 Q0 -18 -13 -24Z" fill="#F28CA0"/><rect x="8" y="-26" width="6" height="13" rx="2.5" fill="#F28CA0"/></g></defs><rect width="760" height="92" fill="url(#skya)"/><circle cx="40" cy="18" r="2.4" fill="#fff"/><circle cx="120" cy="40" r="1.8" fill="#fff"/><circle cx="210" cy="14" r="2.2" fill="#fff"/><circle cx="300" cy="34" r="1.6" fill="#fff"/><circle cx="390" cy="16" r="2.6" fill="#fff"/><circle cx="470" cy="38" r="1.8" fill="#fff"/><circle cx="520" cy="12" r="2" fill="#fff"/><circle cx="95" cy="64" r="1.6" fill="#fff"/><circle cx="255" cy="58" r="2" fill="#fff"/><circle cx="430" cy="60" r="1.6" fill="#fff"/><path d="M0 70 Q70 44 150 64 Q230 44 310 66 L310 92 L0 92Z" fill="#E3EEF8"/><path d="M380 72 Q470 40 560 66 Q640 46 760 68 L760 92 L380 92Z" fill="#E3EEF8"/><path d="M0 80 Q100 68 200 78 T400 77 T600 79 T760 72 V92 H0Z" fill="#fff"/><use href="#pna" transform="translate(110 86) scale(.8)"/><use href="#sca" transform="translate(110 86) scale(.8)"/><use href="#pna" transform="translate(300 88) scale(.7)"/><use href="#pna" transform="translate(470 84) scale(1)"/><use href="#pna" transform="translate(540 86) scale(.85)"/><use href="#sca" transform="translate(540 86) scale(.85)"/><use href="#pna" transform="translate(630 84) scale(1)"/><use href="#sca" transform="translate(630 84) scale(1)"/><use href="#pna" transform="translate(700 87) scale(.8)"/></svg></div>
+<div class="inclass"><b>Lesson 5: Penguins.</b> Choose two measurements. Guess the pattern first. Then colour by species and look inside each group. <a href="#lesson5">Open Lesson 5</a></div>
+<p class="how">Each dot is one penguin. Point to a dot to see the species, the island and the numbers.</p>
+<div class="plot plot2"><svg id="svg-peng" viewBox="0 0 760 420" role="img" aria-label="Scatter plot of two penguin measurements"></svg></div>
+<div class="ctl2"><label>x-axis: <select id="s-px"><option value="fl">Flipper length</option><option value="bl" selected>Bill length</option><option value="bd">Bill depth</option><option value="bm">Body mass</option></select></label><label>y-axis: <select id="s-py"><option value="bm">Body mass</option><option value="bd" selected>Bill depth</option><option value="fl">Flipper length</option><option value="bl">Bill length</option></select></label><label><input type="checkbox" id="c-pcol"> Colour by species</label><label><input type="checkbox" id="c-phide"> Hide the numbers (count first)</label></div>
+<div class="ctl2 chips2" id="p-chips"><span>Show:</span><button class="chip2" data-k="0" aria-pressed="true"><i style="background:#E8736B"></i>Adelie</button><button class="chip2" data-k="1" aria-pressed="true"><i style="background:#8E6BB5"></i>Chinstrap</button><button class="chip2" data-k="2" aria-pressed="true"><i style="background:#2F9E92"></i>Gentoo</button></div>
+<div class="stats" id="st-peng"></div><p class="sub" id="sub-peng"></p>
+<div class="sptabwrap" id="sp-table" hidden></div>
+<p class="small">Data: Palmer penguins, 344 rows, from a copy in the seaborn data repository (some rows have missing numbers; real data is not always clean). Original source: Gorman, Williams and Fraser (2014), Palmer Station LTER (not checked by the teacher). The copy may differ from the original data.</p>
+</section>
+
+<section class="panel" id="p-mine" role="tabpanel" aria-labelledby="t-mine" hidden>
+<div class="inclass"><b>Homework 4: Your own data.</b> Paste your table or upload a CSV. Choose the x and y columns, then look at the scatter plot, the mean lines, Q1–Q4, QCR and r. Click a point to take it out and click again to put it back. Write every point you take out in your data diary. <a href="#homeworks">Open Homeworks</a></div>
+<div class="ctl2"><label class="btn2 filebtn">Upload CSV<input type="file" id="f-mine" accept=".csv,.txt,text/csv,text/plain" hidden></label><button class="btn2" id="b-mex">Try an example (model paper planes)</button><button class="btn2" id="b-mclear">Clear</button></div>
+<label class="how" for="ta-mine">Or paste your table here. The first row has the column names (units in the names, for example "Wing length (cm)"). One case in each row. Use commas or tabs (you can copy from a spreadsheet).</label>
+<textarea id="ta-mine" rows="6" style="width:100%;font:inherit;padding:.5em" placeholder="Wing length (cm),Flight distance (m)&#10;17.0,9.5&#10;20.2,10.0"></textarea>
+<div class="ctl2"><button class="btn2" id="b-mdraw">Draw</button></div>
+<p class="small" id="m-mine"></p>
+<div class="ctl2" id="mine-setup" hidden><label>Name column <select id="sel-mname"></select></label><label>x-axis <select id="sel-mx"></select></label><label>y-axis <select id="sel-my"></select></label></div>
+<div class="plot"><svg id="svg-mine" viewBox="0 0 760 420" role="img" aria-label="Scatter plot of your own data"></svg></div>
+<p class="emptynote" id="e-mine">No data yet. Paste a table or upload a CSV, or press "Try an example".</p>
+<div class="ctl2"><label><input type="checkbox" id="c-mmean" checked> Show mean lines and counts</label><label><input type="checkbox" id="c-mhide"> Hide the numbers (count first)</label><label><input type="checkbox" id="c-mname"> Show the names next to points</label><button class="btn2" id="b-mrestore">Put all points back</button></div>
+<p class="sub" id="sub-mine"></p><div class="stats" id="st-mine"></div>
+</section>
+
+
+<h2>About the numbers</h2>
+<ul class="small">
+<li><b>QCR</b> (quadrant count ratio) = (Q1 + Q3 − Q2 − Q4) ÷ n. The mean lines split the plot into four quadrants. A point exactly on a line is not counted.</li>
+<li><b>r</b> is the correlation coefficient, calculated by the software. In this lab: weak below 0.30, medium from 0.30 to 0.70, strong above 0.70 (a teaching rule, not a law).</li>
+<li>This tool was built with the help of an AI model (Claude). The numbers were checked against separate calculations. See the AI Use Statement.</li>
+<li>Chocolate and Nobel (Lesson 4) and penguins (Lesson 5) use the data described under each plot. The mean lines are drawn from the points on the plot, so they move when you remove points.</li>
+<li>Years: national totals, 1993–2025. Provinces: 81 provinces, 2024. Honey production is in tons of honey.</li>
+<li>Sources: TEPGE, Arıcılık Ürün Raporu 2025 (yearly and province tables); 2025 values from TÜİK. The grouping into 7 regions is the usual geographic one.</li></ul>
+</section>
+<section class="page" id="pg-ai-statement" data-page="ai-statement" hidden>
+<p class="eyebrow">AI Use Statement</p>
+<h1>AI Use Statement</h1>
+<p class="lead">How AI was used to make this unit, what it made, and how each output was checked.</p>
+
+<h2 style="margin-top:1.4em">Tools</h2>
+<p>Claude (Anthropic) was used for: drafting lesson plans, worksheets, answer keys and teacher notes; writing the code of this website and the Lab; making invented example data; and drafting some model examples. One more AI tool made the topic and data-source document (18 topics) used to choose poster topics. I decided the structure, the lesson order, what stays and what is removed, and reviewed the drafts lesson by lesson. Claude was also used for language.</p>
+
+<h2>What AI made (and what it is called in the unit)</h2>
+<div class="tablewrap"><table><tr><th>What</th><th>Where</th><th>How it is marked</th></tr>
+<tr><td>Lesson plans, worksheets, answer keys, teacher notes, possible student work examples</td><td>Lessons 1–6, Homeworks</td><td>Student examples are marked "invented, written by Claude, not real student work".</td></tr>
+<tr><td>The Lab (interactive scatter plots, quadrant counts, r)</td><td>Lab page; used in Lessons 1–5</td><td>Written on the Lab page: "built with the help of an AI model (Claude)".</td></tr>
+<tr><td>Invented messy height and arm-span table</td><td>Lesson 1, Part D2</td><td>Labelled "invented data" in the worksheet.</td></tr>
+<tr><td>Made-up scatter plots for "Guess r"</td><td>Lab, Lesson 5 warm-up</td><td>Labelled "made-up data, not real".</td></tr>
+<tr><td>AI-written claim about hives and honey ("driven", "proves", "always", "best")</td><td>Lesson 4, Claim 2</td><td>The worksheet says "An AI chatbot wrote". It contains mistakes on purpose.</td></tr>
+<tr><td>Headline "Eat chocolate to win a Nobel!" and the news sentence about 2013–2025</td><td>Lesson 4 Claim 1, Lesson 2 Part F</td><td>Written by Claude as teaching examples; not real newspaper text.</td></tr>
+<tr><td>Penguin picture (simple, original drawing in code)</td><td>Lab, Penguins tab</td><td>Made by Claude as an illustration; no existing character.</td></tr>
+<tr><td>Poster topic and data-source document (18 topics)</td><td>Homeworks (example topics)</td><td>AI-made; I used it to choose the three example topics.</td></tr>
+<tr><td>Model examples for the poster project</td><td>Homeworks</td><td>Written by Claude: a model paper-plane project (invented numbers) and three model A3 posters (paper plane, pendulum, cooling water) with invented but realistic numbers. Every one is marked "Prepared with AI help. This is not real student work." The counts, QCR and r were checked by code.</td></tr></table></div>
+
+<h2>How I used AI</h2>
+<ul><li><b>I say what I want to build, then revise step by step.</b> I give the idea (for example a lesson, a simulation or a page of this site), AI makes a first version, and I change it again and again until it fits the students. This works better for me than using AI for questions and answers.</li>
+<li><b>Code I cannot write fast.</b> I do not know GeoGebra coding well and do not have time to learn it in detail. AI writes the code; I decide what the tool must show and check that it does.</li>
+<li><b>Materials and simulations.</b> I used Claude to prepare materials and simulations for my internship school and my private tutoring. A tutoring student said, "This turned out so nice, how did you make it?"</li>
+<li><b>Sources.</b> I gave Claude many sources myself (books, the MEB book, reports). Claude helped me search for more sources and write page-numbered summaries of the readings I chose. I checked the sources that Claude gave me.</li>
+<li><b>Language.</b> I used Claude for language.</li>
+</ul>
+
+<h2>Sources outside the unit</h2>
+<ul class="small"><li>MEB, Matematik 11 (TYMM), Theme 1: Statistical Research Process; MAT.11.1.1 and MAT.11.1.2.</li>
+<li>TEPGE, Arıcılık Ürün Raporu (hives and honey).</li>
+<li>Messerli (2012), NEJM 367(16); Triola (2018) via kustats; Prinz (2020).</li>
+<li>Gorman, Williams and Fraser (2014): Palmer penguins (copy from the seaborn data repository).</li></ul>
+</section>
+<section class="page" id="pg-bookend" data-page="bookend" hidden>
+<p class="eyebrow">Philosophy Bookend</p>
+<h1>Philosophy Bookend</h1>
+<p class="lead">In my math classes, AI will be my technology and resource assistant, but it will never be the teacher of my classes, because I am the teacher.</p>
+<p>At the beginning of the semester, in Mission 1, I had doubts and concerns about AI. I was worried about how I would control its use, because it is very easy to misuse. For example, a student could simply tell AI to do their assignment for them, and I would never want that. It has no meaning or value. My opinion on this hasn't changed: I am still concerned about uncontrolled AI use. However, through the classes, I got to see that AI is not just chatting and what its areas of use are. I think I use it much more effectively when I tell it what I want to make, rather than using it for question and answer. For example, I don't know the coding side of GeoGebra very well, and unfortunately I don't have the time to learn it in detail. But when I tell AI what I want to do, it gives me the code instantly, and by stating my requests and revising at every step, I can produce good work. What matters here, I think, is the big idea that I want to build and give to the students. As of today, I don't think not knowing the technical side is a disadvantage. If AI disappears one day, that might be a problem, but we can deal with that when the time comes.</p>
+<p>With the influence of this course and a friend of mine who studies physics teaching, I saw that I can make great simulations very easily with AI, and sometimes I find them more dynamic, more effective, and more aesthetic than GeoGebra, and again, I never know the code behind them. And I am saying this as someone who has taken Python courses; writing those codes could have taken me days. Also, I care about the design and appearance of a tool, and this can affect my motivation to work, positively or negatively. When I think about the same thing for my students, I believe they will be more willing to work with something that is visually rich, and I can convey exactly what I want to convey. I reflected this in my internship school and my private tutoring as well. My private tutoring student said, "This turned out so nice, how did you make it?", and this feedback was very meaningful to me. These kinds of changes happened on my side, and of course, the fact that I started using Claude this year is also behind them. Right now, it has had a more positive effect mainly on preparing materials. It also makes me feel confident when it comes to searching for sources.</p>
+<p>So, when I think about how else I could use it, I could make my own chatbot, set its rules myself, and ask my students to do things using that chatbot. But I am still clear on one point: I would not want to give an assignment and tell students to do it with AI in this or that way, because this is a math class, after all. However, I think I would use AI more effectively and efficiently if I created a more interactive AI environment that is under my control. Also, to prevent ineffective AI use, I need to design my lessons in a way that does not prompt students to ask questions to gen AI. Additionally, inspired by the website our professor uses, I started making websites, and having everything together in one place, where clicking takes me wherever I want, made me feel very comfortable and good. For example, right now, as students, before exams we have AI generated notes, for example, we ask it to give us questions, and so on, and it gives everything as PDFs, but at the end of the day, reading all of them, with the questions at the back and so on, became hard after a point. But for my finals, I made a website for my courses, with questions in one place, summaries in another, important tables in another, and I first mark the questions and then the answer appears, and so on. It increased my motivation to study a little, and most importantly, having it all in one place prevented confusion in my notes, and I liked that. If I had started something like this from the first year, all the courses I took could be kept very organized in my hands, with every detail and their sources. Right now, I keep them in folders on my computer like 26-27 fall, but the PDFs and so on get mixed up. So my view of AI has not only changed my ideas in mathematics education. I still have big question marks, but let's hope for the best :)</p>
+<p>In conclusion, this semester, the SCED470 course and Claude changed my use of AI and my perspective on it, and this was reflected in my work.</p>
+</section>
+<footer class="foot" id="foot"></footer>
+</div></div>
+<div class="tip" id="tip"></div>
+<script src="app.js"></script><script src="lab.js"></script></body></html>
